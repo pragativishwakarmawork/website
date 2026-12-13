@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinterest Randomiser — Pragati Vishwakarma</title>
+<meta name="description" content="A working web app that connects to Pinterest, lets you pick a board, and shows one random pin from it. Built to cut the scrolling and make starting easier.">
+<meta property="og:title" content="Pinterest Randomiser — Pragati Vishwakarma">
+<meta property="og:description" content="A working web app that connects to Pinterest, lets you pick a board, and shows one random pin from it. Built to cut the scrolling and make starting easier.">
+<link rel="icon" href="../../images/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Poppins:wght@600&family=Geist:wght@400;500;600&family=Inter:wght@400;500;600&family=Syne:wght@400;700&family=Urbanist:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/style.css?v=1797159218">
+</head>
+<body>
+<header class="nav">
+  <a class="nav-logo" href="../../index.html" aria-label="Pragati — home"><img src="../../images/logo.svg" alt="Pragati"></a>
+  <nav class="nav-links">
+    <a href="../../work.html" aria-current="page">Work</a>
+    <a href="../../journal.html">Journal</a>
+    <a href="../../about.html">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="mailto:pragativishwakarma.work@gmail.com">OPEN FOR WORK</a>
+  <button class="nav-toggle" aria-expanded="false">MENU</button>
+</header>
+<main class="case-study" style="--accent:#E60023;--accent-ink:#B8001C;--accent-soft:#FFF0F2">
+<section class="page-head cs-head"><div class="hero-grid"></div><div class="wrap">
+  <a class="back-link" href="../../work.html" data-cursor="Click to go back">← All work</a>
+  <div class="cs-hero">
+    <div class="cs-hero-copy">
+      <h1>Pinterest Randomiser</h1>
+      <p>A working web app that connects to Pinterest, lets you pick a board, and shows one random pin from it. Built to cut the scrolling and make starting easier.</p>
+      <div class="cs-links"><a class="btn btn-dark" href="https://pinterest-randomiser.vercel.app" target="_blank" rel="noopener">Try the live app ↗</a><a class="btn btn-light" href="https://github.com/pragativishwakarmawork/Pinterest-Randomiser" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+    </div>
+    <div class="cs-hero-img"><img src="../../images/project-pinterest.png" alt="Pinterest Randomiser running on a laptop"></div>
+  </div>
+  <nav class="cs-toc" aria-label="On this page"><a href="#overview"><span>01</span>Overview</a><a href="#problem"><span>02</span>The problem</a><a href="#product-experience"><span>03</span>Product experience</a><a href="#under-the-hood"><span>04</span>Under the hood</a><a href="#challenges"><span>05</span>Challenges &amp; learnings</a><a href="#working-product"><span>06</span>The working product</a><a href="#whats-next"><span>07</span>What’s next</a></nav>
+</div></section>
+<section class="cs-section" id="overview">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">01 <span>Overview</span></p><h2 class="cs-title">Meet Pinterest Randomiser</h2></div></div>
+    <div class="cs-overview">
+      <div><p class="cs-lead">A web app that connects to your Pinterest account, lets you pick a board, and shows you one random pin from it.</p></div>
+      <aside class="cs-meta"><div><p class="label">My role</p><div class="tags"><span class="tag">Product design</span><span class="tag">AI-assisted build</span></div></div><div><p class="label">Project type</p><div class="tags"><span class="tag">Product build (Web App)</span></div></div><div><p class="label">Tech stack</p><div class="chips"><span>Next.js 14</span><span>TypeScript</span><span>Tailwind CSS</span><span>Pinterest API (OAuth 2.0)</span><span>Vercel</span></div></div><div><p class="label">Status</p><span class="status-pill live">Live</span><small class="status-note">Access is limited by Pinterest API trial mode.</small></div></aside>
+    </div>
+  </div>
+</section>
+<section class="cs-section" id="problem">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">02 <span>The problem</span></p><h2 class="cs-title">Too many pins. Too little doing.</h2></div><div class="cs-headtext is-under"><div class="cs-prose"><p class="cs-text">I save a lot of inspiration on Pinterest, and I rarely act on it. Scrolling my boards felt productive, but picking one thing to actually try took a long time.</p></div></div></div>
+    <div class="hypothesis"><span class="hyp-tag">Hypothesis</span><p>If the app picks for me, I&#x27;m more likely to start something.</p><small>This is a hypothesis. I haven&#x27;t measured whether it changes behaviour.</small></div>
+  </div>
+</section>
+<section class="cs-section" id="product-experience">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">03 <span>Product experience</span></p><h2 class="cs-title">From board to random pick</h2></div></div>
+    <div class="cs-subhead"><h3 class="cs-sub">User flow</h3></div><ol class="flow"><li><span class="step-n">1</span><span class="step-t">Connect Pinterest</span></li><li><span class="step-n">2</span><span class="step-t">Authorise</span></li><li><span class="step-n">3</span><span class="step-t">Select a board</span></li><li><span class="step-n">4</span><span class="step-t">Fetch pins</span></li><li><span class="step-n">5</span><span class="step-t">Generate a random pin</span></li><li><span class="step-n">6</span><span class="step-t">View or generate again</span></li></ol><div class="cs-subhead"><h3 class="cs-sub">Key screens</h3></div><div class="cs-screens"><figure class="shot"><img src="../../images/pinterest-screen-login.jpg" alt="1. Log in with Pinterest" loading="lazy" data-zoom="1. Log in with Pinterest" tabindex="0" role="button" data-cursor="Click to enlarge"><figcaption>1. Log in with Pinterest</figcaption></figure><figure class="shot"><img src="../../images/pinterest-screen-boards.jpg" alt="2. Pick a board" loading="lazy" data-zoom="2. Pick a board" tabindex="0" role="button" data-cursor="Click to enlarge"><figcaption>2. Pick a board</figcaption></figure><figure class="shot"><img src="../../images/pinterest-screen-random-pin.jpg" alt="3. Get a random pin" loading="lazy" data-zoom="3. Get a random pin" tabindex="0" role="button" data-cursor="Click to enlarge"><figcaption>3. Get a random pin</figcaption></figure></div><div class="cs-subhead"><h3 class="cs-sub">Key design decisions</h3></div><div class="decisions cols-3"><div class="decision"><span class="decision-n">01</span><h4>One job per screen</h4><p>Login, choose a board, see a pin.</p></div><div class="decision"><span class="decision-n">02</span><h4>Pinterest-style board cards</h4><p>2x2 thumbnails and a lock icon for private boards.</p></div><div class="decision"><span class="decision-n">03</span><h4>Tap again to deselect</h4><p>The Generate button only appears when a board is selected.</p></div><div class="decision"><span class="decision-n">04</span><h4>Sticky actions</h4><p>The board grid scrolls, but Generate and Log out stay fixed.</p></div><div class="decision"><span class="decision-n">05</span><h4>Uncropped pins</h4><p>Each pin shows at its original ratio.</p></div><div class="decision"><span class="decision-n">06</span><h4>Easy re-rolls</h4><p>&quot;Generate again&quot; and a fixed back button.</p></div></div>
+  </div>
+</section>
+<section class="cs-section" id="under-the-hood">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">04 <span>Under the hood</span></p><h2 class="cs-title">Building the experience</h2></div></div>
+    <div class="decisions cols-3"><div class="decision"><h4>Authentication</h4><p>Pinterest OAuth 2.0. The server exchanges the code for a token and stores it in a cookie.</p></div><div class="decision"><h4>Boards</h4><p>API routes fetch the user&#x27;s boards and a preview of each board&#x27;s images.</p></div><div class="decision"><h4>Random pin</h4><p>An API route fetches a board&#x27;s pins and returns one at random.</p></div><div class="decision"><h4>Frontend</h4><p>Next.js 14, TypeScript and Tailwind. The home page switches between three views: login, board selection and random pin.</p></div><div class="decision"><h4>Deployment</h4><p>GitHub to Vercel, with environment variables for the Pinterest credentials.</p></div></div><div class="cs-subhead"><h3 class="cs-sub">Architecture</h3></div><ol class="arch"><li><b>Browser</b><small>Login, board selection and random pin views</small></li><li><b>Next.js API routes</b><small>Auth, boards, random pin</small></li><li><b>Pinterest API</b><small>OAuth 2.0, boards and pins</small></li></ol>
+  </div>
+</section>
+<section class="cs-section" id="challenges">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">05 <span>Challenges &amp; learnings</span></p><h2 class="cs-title">What I had to figure out</h2></div></div>
+    <div class="challenges"><div class="ch-item"><h4 class="ch-title">OAuth redirects in production</h4><div class="ch-row"><div><p class="label">Issue</p><p>After deploying, login kept sending me back to localhost.</p></div><div><p class="label">What I did</p><p>Added the production callback URL in the Pinterest app settings and updated the redirect environment variable on Vercel.</p></div></div></div><div class="ch-item"><h4 class="ch-title">Handling &quot;not logged in&quot; cleanly</h4><div class="ch-row"><div><p class="label">Issue</p><p>The auth check returned a 401 error for logged-out users and broke the page.</p></div><div><p class="label">What I did</p><p>Handled the 401 so the login screen shows instead.</p></div></div></div><div class="ch-item"><h4 class="ch-title">Boards with few pins</h4><div class="ch-row"><div><p class="label">Issue</p><p>Boards with 1–3 pins showed empty placeholder boxes.</p></div><div><p class="label">What I did</p><p>Changed the thumbnail layout based on how many images a board has.</p></div></div></div><div class="ch-item"><h4 class="ch-title">Missing images</h4><div class="ch-row"><div><p class="label">Issue</p><p>Some board thumbnails and the profile photo didn&#x27;t load.</p></div><div><p class="label">What I did</p><p>Fixed the image data coming from the API routes and added fallbacks.</p></div></div></div><div class="ch-item"><h4 class="ch-title">Directing an AI build</h4><div class="ch-row"><div><p class="label">Issue</p><p>Vague prompts gave wrong results, and changes sometimes didn&#x27;t show up.</p></div><div><p class="label">What I did</p><p>Wrote specific prompts with mockups attached, then checked every screen against the design.</p></div></div></div></div>
+  </div>
+</section>
+<section class="cs-section" id="working-product">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">06 <span>The working product</span></p><h2 class="cs-title">See it in action</h2></div></div>
+    <video class="cs-video" src="../../videos/pinterest-randomiser-demo.mp4" poster="../../images/pinterest-screen-login.jpg" controls playsinline preload="metadata"></video><div class="cs-links"><a class="btn btn-dark" href="https://pinterest-randomiser.vercel.app" target="_blank" rel="noopener">Try the live app ↗</a><a class="btn btn-light" href="https://github.com/pragativishwakarmawork/Pinterest-Randomiser" target="_blank" rel="noopener">View on GitHub ↗</a></div><p class="access-note"><b>Access note:</b> The app uses Pinterest&#x27;s trial API access. Login may not work for every account.</p>
+  </div>
+</section>
+<section class="cs-section" id="whats-next">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">07 <span>What’s next</span></p><h2 class="cs-title">Future iterations</h2></div><div class="cs-headtext is-under"><div class="cs-prose"><p class="cs-text">None of these are built yet.</p></div></div></div>
+    <ul class="next-list"><li><span>Inspiration roulette: show 3 options to pick from instead of 1.</span><span class="status-pill exploring">Exploring</span></li><li><span>Pin reactions: mark a pin as &quot;want to recreate&quot;, &quot;saved for later&quot; or &quot;not the mood today&quot;.</span><span class="status-pill exploring">Exploring</span></li><li><span>Creative streaks: track how often you actually recreate something, instead of endlessly collecting inspiration.</span><span class="status-pill exploring">Exploring</span></li></ul>
+  </div>
+</section>
+<section class="cs-next"><div class="wrap">
+  <a class="next-card" href="../../work/crave/" style="--accent:#FF6B35;--accent-ink:#C2410C;--accent-soft:#FFF3EC" data-cursor="Next project">
+    <div class="next-img"><img src="../../images/project-crave.png" alt="" loading="lazy"></div>
+    <div class="next-copy">
+      <p class="label">Next project</p>
+      <h2>Crave (food concierge app)</h2>
+      <p class="next-desc">A food discovery app that connects people with foodies who know the good spots. Less endless scrolling through restaurant listings, more personal recommendations worth trying.</p>
+      <div class="tags"><span class="tag">Product design</span><span class="tag">UX research</span></div>
+      <span class="next-go">View case study <b>→</b></span>
+    </div>
+  </a>
+</div></section>
+</main>
+<footer class="footer" id="contact">
+  <div class="wrap footer-inner">
+    <div>
+      <h2>Let’s <em>Chat.</em></h2>
+      <div class="socials">
+        <a href="mailto:pragativishwakarma.work@gmail.com" aria-label="Email" data-cursor="Email me"><img src="../../icons/gmail.svg" alt=""></a>
+        <a href="https://www.linkedin.com/in/pragati-vishwakarma-886372194/" target="_blank" rel="noopener" aria-label="LinkedIn" data-cursor="LinkedIn"><img src="../../icons/linkedin.svg" alt=""></a>
+        <a href="https://www.behance.net/pragativishwakarma" target="_blank" rel="noopener" aria-label="Behance" data-cursor="Behance"><img src="../../icons/behance.svg" alt=""></a>
+        <a href="https://www.instagram.com/pragati.irl/" target="_blank" rel="noopener" aria-label="Instagram" data-cursor="Instagram"><img src="../../icons/instagram.svg" alt=""></a>
+      </div>
+      <p class="copyright">© 2026 Pragati. All rights reserved. Please don’t copy, steal, or “get inspired” a little too hard — I see you. Every pixel, brushstroke, and late-night idea here was made with too much coffee, too little sleep, and a whole lot of love. Respect the craft, share the vibes, and remember: creative karma is real.</p>
+    </div>
+    <div class="footer-art">
+      <a class="disc" href="../../resume.html" target="_blank" rel="noopener" aria-label="Download my resume" data-cursor="Grab my resume"><img src="../../icons/resume-sticker.svg" alt="Click here for resume"></a>
+      <a class="sticker" href="mailto:pragativishwakarma.work@gmail.com" aria-label="Worked with me? Email me" data-cursor="Leave me a note"><img src="../../images/sticker-lets-chat.svg" alt="Worked with me? Leave me a note"></a>
+      <img class="girl" src="../../images/footer-pragati.png" width="595" height="595" alt="3D illustration of Pragati at her laptop with her cat" loading="lazy">
+    </div>
+  </div>
+</footer>
+<dialog class="note-window" aria-label="Pop-up window" data-cursor="Click outside to close" data-resizable>
+  <div class="note-bar" data-cursor="Drag to move">
+    <div class="lights"><button class="light-close" type="button" aria-label="Close" data-cursor="Close"></button><span></span><span></span></div>
+    <p class="note-bar-title"></p>
+  </div>
+  <div class="note-scroll" data-cursor=""></div>
+</dialog>
+
+<div class="cursor-label" popover="manual" aria-hidden="true"></div>
+<script src="../../js/main.js?v=1797159218"></script>
+</body>
+</html>
