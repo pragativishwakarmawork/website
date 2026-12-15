@@ -1224,38 +1224,72 @@ a.who-link:hover img { transform: scale(1.06); }
 .tab-next { grid-column: 1 / -1; display: flex; justify-content: flex-end; }
 @media (max-width: 860px) { .tab-next { justify-content: stretch; } .tab-next .btn { flex: 1; justify-content: center; } }
 
-/* ---------- AI chat bubble ---------- */
-.pvc-launch { position: fixed; right: 20px; bottom: 20px; z-index: 60; display: flex; align-items: center; gap: 8px; padding: 12px 18px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; font: 500 15px var(--inter); cursor: pointer; box-shadow: 0 8px 24px rgba(0,0,0,.18); transition: transform .2s, box-shadow .2s; }
-.pvc-launch:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(0,0,0,.22); }
-.pvc-launch:focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
-.pvc-spark { color: var(--pink); font-size: 16px; }
-.pvc-launch.is-open { opacity: 0; pointer-events: none; }
-.pvc-panel { position: fixed; right: 20px; bottom: 20px; z-index: 61; width: min(380px, calc(100vw - 40px)); height: min(560px, calc(100vh - 120px)); display: flex; flex-direction: column; background: #fff; border: 1px solid #ece6ea; border-radius: 24px; box-shadow: 0 20px 60px rgba(0,0,0,.18); overflow: hidden; font-family: var(--inter); }
+/* ---------- AI chat ("talk to me") ---------- */
+@property --pvc-a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.pvc-orb { position: relative; flex: none; width: 44px; height: 44px; border-radius: 50%; overflow: hidden; isolation: isolate;
+  background: conic-gradient(from var(--pvc-a), #f95fe7, #ffb3d9, #f1e6f2, #c9a7ff, #ffd6b8, #f95fe7);
+  box-shadow: inset 0 0 12px rgba(255,255,255,.7); animation: pvc-swirl 9s linear infinite; }
+.pvc-orb::before { content: ""; position: absolute; inset: 10%; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff 0%, rgba(255,255,255,.75) 30%, transparent 70%); filter: blur(4px); animation: pvc-drift 6s ease-in-out infinite alternate; }
+.pvc-orb::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 70% 80%, rgba(227,79,207,.55), transparent 60%); filter: blur(5px); animation: pvc-drift 7s ease-in-out infinite alternate-reverse; }
+@keyframes pvc-swirl { to { --pvc-a: 360deg; } }
+@keyframes pvc-drift { from { translate: -6% -4%; scale: 1; } to { translate: 8% 6%; scale: 1.15; } }
+@keyframes pvc-breathe { 0%,100% { scale: 1; } 50% { scale: 1.12; } }
+.pvc-orb.is-thinking { animation: pvc-swirl 2.2s linear infinite, pvc-breathe 1.4s ease-in-out infinite; }
+
+.pvc-launch { position: fixed; right: 22px; bottom: 22px; z-index: 60; display: flex; align-items: center; gap: 10px; padding: 6px 18px 6px 6px; border: 1px solid rgba(255,255,255,.8); border-radius: 999px; background: rgba(255,255,255,.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); color: var(--ink); font: 500 15px var(--inter); cursor: pointer; box-shadow: 0 10px 30px rgba(227,79,207,.18), 0 2px 6px rgba(0,0,0,.06); transition: transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s; }
+.pvc-launch:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(227,79,207,.28), 0 2px 6px rgba(0,0,0,.06); }
+.pvc-launch:hover .pvc-orb { animation-duration: 3s; }
+.pvc-launch:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.pvc-launch-text b { font-weight: 600; }
+.pvc-launch.is-open { opacity: 0; pointer-events: none; transform: scale(.9); }
+
+.pvc-panel { position: fixed; right: 22px; bottom: 22px; z-index: 61; width: min(400px, calc(100vw - 44px)); height: min(620px, calc(100vh - 110px)); display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; font-family: var(--inter);
+  background: linear-gradient(180deg, #fdf6fc 0%, #fffdfb 38%, #fffdfb 100%); border: 1px solid #f3e4f0; box-shadow: 0 30px 80px rgba(120,40,110,.18), 0 4px 14px rgba(0,0,0,.05);
+  transform-origin: bottom right; animation: pvc-pop .35s cubic-bezier(.2,.9,.25,1.1); }
 .pvc-panel[hidden] { display: none; }
-.pvc-head { display: flex; justify-content: space-between; gap: 12px; padding: 16px 16px 12px 20px; border-bottom: 1px solid #f1ecef; background: var(--lilac); }
-.pvc-title { margin: 0; font: 700 17px var(--syne); display: flex; align-items: center; gap: 8px; }
-.pvc-badge { font: 600 10px var(--inter); letter-spacing: .06em; padding: 3px 7px; border-radius: 999px; background: var(--ink); color: #fff; }
-.pvc-sub { margin: 4px 0 0; font-size: 12.5px; line-height: 1.4; color: #555; }
-.pvc-close { flex: none; width: 32px; height: 32px; border: 0; border-radius: 50%; background: #fff; font-size: 20px; line-height: 1; cursor: pointer; }
+@keyframes pvc-pop { from { opacity: 0; transform: translateY(12px) scale(.96); } }
+.pvc-head { display: flex; align-items: center; gap: 12px; padding: 16px 16px 12px 18px; }
+.pvc-head .pvc-orb { width: 38px; height: 38px; }
+.pvc-who { flex: 1; min-width: 0; }
+.pvc-title { margin: 0; font: 700 18px var(--syne); line-height: 1.1; }
+.pvc-sub { margin: 3px 0 0; font-size: 12.5px; color: var(--muted); }
+.pvc-close { flex: none; width: 34px; height: 34px; border: 0; border-radius: 50%; background: rgba(0,0,0,.05); color: var(--ink); font-size: 18px; line-height: 1; cursor: pointer; transition: background .2s; }
+.pvc-close:hover { background: rgba(0,0,0,.09); }
 .pvc-close:focus-visible, .pvc-chip:focus-visible, .pvc-send:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.pvc-log { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; overscroll-behavior: contain; }
-.pvc-msg { max-width: 85%; padding: 10px 14px; border-radius: 18px; font-size: 14.5px; line-height: 1.5; overflow-wrap: anywhere; }
-.pvc-msg.is-bot { align-self: flex-start; background: var(--cream); border: 1px solid #f0ebe8; border-bottom-left-radius: 6px; }
-.pvc-msg.is-user { align-self: flex-end; background: var(--ink); color: #fff; border-bottom-right-radius: 6px; }
-.pvc-msg a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 2px; }
-.pvc-msg.is-typing { color: var(--muted); letter-spacing: .2em; }
-.pvc-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 16px 10px; }
+
+.pvc-log { flex: 1; overflow-y: auto; padding: 8px 20px 16px; display: flex; flex-direction: column; gap: 16px; overscroll-behavior: contain; scroll-behavior: smooth; }
+.pvc-msg { font-size: 15.5px; line-height: 1.55; overflow-wrap: anywhere; }
+.pvc-msg.is-bot { align-self: stretch; color: var(--ink); padding-right: 12px; }
+.pvc-msg.is-user { align-self: flex-end; max-width: 82%; padding: 10px 16px; border-radius: 22px; background: var(--ink); color: #fff; animation: pvc-up .3s ease-out; }
+@keyframes pvc-up { from { opacity: 0; transform: translateY(6px); } }
+.pvc-msg a { color: var(--accent-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.pvc-w { opacity: 0; animation: pvc-word .45s ease-out forwards; }
+@keyframes pvc-word { from { opacity: 0; filter: blur(3px); } to { opacity: 1; filter: none; } }
+.pvc-think { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 14.5px; }
+.pvc-think .pvc-orb { width: 22px; height: 22px; }
+
+.pvc-chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 20px 12px; }
 .pvc-chips[hidden] { display: none; }
-.pvc-chip { border: 1px solid #e6dfe3; background: #fff; border-radius: 999px; padding: 7px 12px; font: 500 13px var(--inter); color: #333; cursor: pointer; }
-.pvc-chip:hover { border-color: var(--pink); background: var(--accent-soft); }
-.pvc-form { display: flex; align-items: flex-end; gap: 8px; padding: 10px 12px 12px; border-top: 1px solid #f1ecef; }
-.pvc-form textarea { flex: 1; resize: none; border: 1px solid #e6dfe3; border-radius: 16px; padding: 10px 14px; font: 400 14.5px/1.4 var(--inter); max-height: 120px; }
-.pvc-form textarea:focus { outline: none; border-color: var(--ink); }
-.pvc-send { flex: none; width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--ink); color: #fff; font-size: 18px; cursor: pointer; }
-.pvc-send:disabled { opacity: .4; cursor: default; }
+.pvc-chip { border: 1px solid #eedbe9; background: #fff; border-radius: 999px; padding: 8px 14px; font: 500 13.5px var(--inter); color: #333; cursor: pointer; transition: border-color .2s, background .2s, transform .2s; animation: pvc-up .4s ease-out backwards; }
+.pvc-chip:nth-child(2) { animation-delay: .06s; } .pvc-chip:nth-child(3) { animation-delay: .12s; } .pvc-chip:nth-child(4) { animation-delay: .18s; }
+.pvc-chip:hover { border-color: var(--pink); background: var(--accent-soft); transform: translateY(-1px); }
+
+.pvc-form { display: flex; align-items: flex-end; gap: 8px; margin: 0 12px 12px; padding: 6px 6px 6px 16px; background: #fff; border: 1px solid #eee3ec; border-radius: 26px; box-shadow: 0 4px 14px rgba(0,0,0,.04); transition: border-color .2s, box-shadow .2s; }
+.pvc-form:focus-within { border-color: var(--pink); box-shadow: 0 0 0 4px rgba(249,95,231,.12); }
+.pvc-form textarea { flex: 1; resize: none; border: 0; padding: 9px 0; background: none; font: 400 15px/1.4 var(--inter); color: var(--ink); max-height: 120px; outline: none; }
+.pvc-send { flex: none; width: 38px; height: 38px; border: 0; border-radius: 50%; background: var(--ink); color: #fff; font-size: 17px; cursor: pointer; transition: transform .2s, opacity .2s; }
+.pvc-send:hover:not(:disabled) { transform: scale(1.06); }
+.pvc-send:disabled { opacity: .3; cursor: default; }
+
 @media (max-width: 600px) {
-  .pvc-launch { right: 14px; bottom: 14px; padding: 11px 16px; font-size: 14px; }
-  .pvc-panel { right: 0; bottom: 0; width: 100vw; height: min(85dvh, 640px); border-radius: 24px 24px 0 0; }
+  .pvc-launch { right: 14px; bottom: 14px; padding: 5px 5px; }
+  .pvc-launch .pvc-orb { width: 46px; height: 46px; }
+  .pvc-launch-text { display: none; }
+  .pvc-panel { right: 0; bottom: 0; width: 100vw; height: min(88dvh, 680px); border-radius: 28px 28px 0 0; transform-origin: bottom center; }
   .pvc-form textarea { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pvc-orb, .pvc-orb::before, .pvc-orb::after, .pvc-panel, .pvc-chip, .pvc-msg.is-user { animation: none !important; }
+  .pvc-w { animation: none; opacity: 1; }
 }
 @media print { .pvc-launch, .pvc-panel { display: none !important; } }
