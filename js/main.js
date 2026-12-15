@@ -517,3 +517,23 @@ if (strip) {
   strip.querySelectorAll('video').forEach((vd) => vio.observe(vd));
   strip.addEventListener('click', () => { if (lightbox.open) viewer = true; });
 }
+
+/* Download PDF: let people choose where to save it (Chrome/Edge "Save as" dialog); other browsers download normally */
+document.querySelectorAll('.cv-actions a[download]').forEach((link) => {
+  if (!window.showSaveFilePicker) return;
+  link.addEventListener('click', async (e) => {
+    e.preventDefault();
+    try {
+      const handle = await window.showSaveFilePicker({
+        suggestedName: link.getAttribute('download'),
+        types: [{ description: 'PDF document', accept: { 'application/pdf': ['.pdf'] } }],
+      });
+      const res = await fetch(link.href);
+      if (!res.ok) throw new Error(res.status);
+      const out = await handle.createWritable();
+      await res.body.pipeTo(out);
+    } catch (err) {
+      if (err.name !== 'AbortError') window.location.href = link.href;
+    }
+  });
+});
