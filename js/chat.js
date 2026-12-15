@@ -248,45 +248,51 @@
   }
   // Natural voice from the relay (Cloudflare Aura), played through Web Audio so the orb can move with it.
   // Falls back to the browser's own voice if that fails (offline, daily limit, old browser).
-  const TTS = new URL('/tts', API).href;
-  let actx = null, current = null, rafId = 0;
-  function unlockAudio() {
-    try { actx = actx || new (window.AudioContext || window.webkitAudioContext)(); actx.resume(); } catch { actx = null; }
+  // Played through a normal <audio> element (media volume), not Web Audio: while the mic is in use,
+  // Web Audio can get routed like a phone call (quiet / earpiece) until the volume button is pressed.
+  let player = null, playUrl = null;
+  const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+  const session = (type) => { try { if (navigator.audioSession) navigator.audioSession.type = type; } catch {} };
+  function unlockAudio() {            // runs inside the "Start voice" tap, so later playback is allowed
+    player = player || new Audio();
+    player.playsInline = true; player.preload = 'auto';
+    player.src = SILENT; player.volume = 1;
+    player.play().catch(() => {});
   }
   const spoken = (text) => text.replace(/https?:\/\/\S+/g, '').replace(EMAIL, 'my email, it’s on the site').replace(/\s*\n+\s*/g, ' ').trim();
   function browserSpeak(plain) {
     return new Promise((resolve) => {
       const u = new SpeechSynthesisUtterance(plain);
       if (pickedVoice) u.voice = pickedVoice;
-      u.rate = 1.02; u.pitch = 1.05;
+      u.rate = 1.02; u.pitch = 1.05; u.volume = 1;
       u.onboundary = () => { bigOrb.classList.remove('is-pop'); void bigOrb.offsetWidth; bigOrb.classList.add('is-pop'); };
       u.onend = u.onerror = () => resolve();
       speechSynthesis.cancel(); speechSynthesis.speak(u);
     });
   }
   async function naturalSpeak(plain) {
-    if (!actx) throw new Error('no audio');
+    if (!player) throw new Error('no audio');
     const res = await fetch(TTS, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: plain.slice(0, 700) }) });
     if (!res.ok) throw new Error('tts ' + res.status);
-    const buf = await actx.decodeAudioData(await res.arrayBuffer());
+    const blob = await res.blob();
     if (!voiceOn) return;
-    return new Promise((resolve) => {
-      const src = actx.createBufferSource(), an = actx.createAnalyser();
-      an.fftSize = 256; src.buffer = buf; src.connect(an); an.connect(actx.destination);
-      const data = new Uint8Array(an.frequencyBinCount);
-      const tick = () => { an.getByteFrequencyData(data); let sum = 0; for (const v of data) sum += v; bigOrb.style.scale = String(1 + Math.min(sum / data.length / 255 * 0.9, 0.22)); rafId = requestAnimationFrame(tick); };
-      if (!calm.matches) tick();
-      src.onended = () => { cancelAnimationFrame(rafId); bigOrb.style.scale = ''; current = null; resolve(); };
-      current = src; src.start();
+    if (playUrl) URL.revokeObjectURL(playUrl);
+    playUrl = URL.createObjectURL(blob);
+    await new Promise((resolve, reject) => {
+      player.onended = resolve; player.onerror = () => reject(new Error('playback'));
+      player.src = playUrl; player.volume = 1;
+      player.play().catch(reject);
     });
   }
+  const TTS = new URL('/tts', API).href;
   async function speak(text) {
     const plain = spoken(text);
     speaking = true; setVoiceState('speaking');
+    session('playback');               // iPhone: play through the speaker at media volume
     try { await naturalSpeak(plain); } catch { if (voiceOn) await browserSpeak(plain); }
     speaking = false;
   }
-  function stopAudio() { try { current && current.stop(); } catch {} current = null; cancelAnimationFrame(rafId); bigOrb.style.scale = ''; speechSynthesis.cancel(); }
+  function stopAudio() { try { player && player.pause(); } catch {} speechSynthesis.cancel(); }
   function listen() {
     if (!voiceOn || speaking || busy) return;
     setVoiceState('listening');
@@ -318,6 +324,7 @@
       if (go && voiceOn) { if (samePage(localHref(go.url))) goTo(go.url); else { stopVoice(); goTo(go.url); return; } }
       if (voiceOn) { if (limitReached()) { voiceState.textContent = 'That’s a wrap for this chat!'; return; } listen(); }
     };
+    session('play-and-record');
     try { rec.start(); } catch { setTimeout(listen, 400); }
   }
   function startVoice() {
@@ -332,7 +339,7 @@
   function stopVoice() {
     voiceOn = false;
     try { rec && rec.abort(); } catch {}
-    rec = null; stopAudio(); speaking = false;
+    rec = null; stopAudio(); speaking = false; session('auto');
     panel.classList.remove('is-voice'); voiceView.hidden = true;
     toBottom();
   }
