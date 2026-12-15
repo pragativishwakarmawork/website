@@ -346,6 +346,12 @@ function initTabs(root) {
       const scroller = box.closest('.note-scroll');
       if (scroller && scroller.scrollTop > box.offsetTop) scroller.scrollTop = box.offsetTop - 8;
     };
+    // "Next" buttons under each panel: switch tab, bring the tab bar back into view
+    box.querySelectorAll('[data-tab-go]').forEach((btn) => btn.addEventListener('click', () => {
+      const t = tabs[+btn.dataset.tabGo]; pick(t); t.focus({ preventScroll: true });
+      const top = box.getBoundingClientRect().top;
+      if (top < 0) window.scrollBy({ top: top - 100, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }));
     tabs.forEach((t, i) => {
       t.addEventListener('click', () => pick(t));
       t.addEventListener('keydown', (e) => {
