@@ -1,0 +1,12 @@
+Official logo sources (downloaded unaltered):
+figma.svg        https://static.figma.com/app/icon/2/favicon.svg (Figma's own app icon)
+photoshop.svg    https://www.adobe.com/content/dam/cc/icons/photoshop.svg (Adobe 2025 product icon)
+illustrator.svg  https://www.adobe.com/content/dam/cc/icons/illustrator.svg
+indesign.svg     https://www.adobe.com/content/dam/cc/icons/indesign.svg
+procreate.png    procreate.com app icon (procreate-assets-cdn.procreate.com)
+framer.svg       framer.com/brand brand kit, "Framer Icon Black.svg" (viewBox added only)
+nextjs.svg       https://vercel.com/geist/brands/assets/nextjs-symbol-black.svg
+vercel.svg       https://vercel.com/geist/brands/assets/vercel-symbol-black.svg
+tailwindcss.svg  https://tailwindcss.com/brand (mark)
+claude.svg       Anthropic press kit (anthropic.com/press-kit), "Claude Spark - Clay.svg"
+cursor.svg       cursor.com/brand brand kit, "CUBE_2D_LIGHT.svg"
