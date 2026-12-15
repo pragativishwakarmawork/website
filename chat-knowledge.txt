@@ -11,10 +11,11 @@ PROJECT STORE
 1x Pinterest Randomiser LIVE
 1x Crave LIVE
 1x HDFC UX refresh LIVE
+1x AI agent + portfolio LIVE
 1x Stash SOON
 1x Parcel SOON
 ------------------------
-TOTAL 5
+TOTAL 6
 Thank you, come again ✿
 (ADMIT ONE)
 THE CURIOSITY JOURNAL
@@ -52,7 +53,7 @@ Product concept (Mobile App)
 My role:
 Product design UX research
 View this project
-Portfolio rebuild + AI agent
+AI agent + portfolio rebuild
 How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
 Project type:
 Personal product (Website + AI agent)
@@ -350,7 +351,7 @@ UX Research, Interaction Design, UI Design
 Live
 →
 04
-Portfolio rebuild + AI agent How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
+AI agent + portfolio rebuild How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
 Personal product (Website + AI agent)
 Product design, AI-assisted build
 Live
@@ -875,7 +876,7 @@ The biggest lesson was that good banking UX isn’t about putting every feature 
 Less searching. Clearer choices. More confident banking.
 Explore the prototype ↗
 Next project
-Portfolio rebuild + AI agent
+AI agent + portfolio rebuild
 How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
 Product design AI-assisted build
 View case study →
