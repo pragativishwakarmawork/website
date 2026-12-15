@@ -251,3 +251,6 @@
 .tk-card .tool-ico { width: 44px; height: 44px; }
 .tk-card b { font: 500 14px var(--dm); color: #333; text-align: center; }
 @media (max-width: 860px) { .tk-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .tk-card { padding: 18px 6px 14px; gap: 10px; } .tk-card .tool-ico { width: 36px; height: 36px; } .tk-card b { font-size: 12px; } }
+/* Desktop: one calm, even row (no orphan row); mid widths split 6 + 5 */
+@media (min-width: 1100px) { .tk-grid { grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 12px; } .tk-card { padding: 22px 6px 16px; } .tk-card b { font-size: 13px; white-space: nowrap; } }
+@media (min-width: 861px) and (max-width: 1099px) { .tk-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
