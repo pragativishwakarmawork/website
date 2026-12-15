@@ -8,7 +8,7 @@
 @media (min-width: 861px) {
   .hero-clutter h1 { font-size: clamp(64px, 6vw, 90px); line-height: 1.2; }
   .hero-clutter .tagline, .hero-clutter .typed { font-size: clamp(32px, 3vw, 45px); line-height: 1.2; }
-  .hero-clutter .hero-text { left: clamp(40px, 5.2vw, 75px); }
+  .hero-clutter .hero-text { left: calc(var(--frame-off) + clamp(40px, 5.2vw, 75px)); }
 }
 .clutter {
   position: absolute; z-index: 2; right: 28px; top: 72px; width: 640px; height: 640px;

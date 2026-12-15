@@ -24,7 +24,9 @@ document.querySelectorAll('[data-clutter]').forEach((pile) => {
       copyRight = Math.max(copyRight, range.getBoundingClientRect().right - h.left);
     });
     const navH = 96, gap = 48, edge = 24;
-    const left = copyRight + gap, right = h.width - edge;
+    // Stay inside the same max-width frame as the nav (see --frame in style.css)
+    const frame = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--frame')) || 1440;
+    const left = copyRight + gap, right = h.width - Math.max(0, (h.width - frame) / 2) - edge;
     const heroH = h.height;
     const top = navH, bottom = heroH - 16;
     let s = Math.max(0.45, Math.min(1.15, (right - left) / SPREAD_W, (bottom - top) / SPREAD_H));
