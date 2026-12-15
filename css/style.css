@@ -1084,17 +1084,29 @@ a.who-link:hover img { transform: scale(1.06); }
 }
 @media print {
   /* The PDF is the live résumé sheet: same desktop two-column layout, scaled to fit A4 */
-  @page { size: A4; margin: 11mm 0; }
+  @page { size: A4; margin: 9mm 0; }
   html, body { background: #fff; }
   .nav, .footer, .cv-bar, .cursor-label, .hero-grid, .note-window, .lightbox { display: none !important; }
   .cv-page { padding: 0; background: #fff; overflow: visible; }
-  .cv-sheet { width: 1040px; zoom: .76; margin: 0 auto; padding: 0 60px; border-radius: 0; box-shadow: none; }
+  .cv-sheet { width: 1040px; zoom: .62; margin: 0 auto; padding: 0 60px; border-radius: 0; box-shadow: none; }
   .cv-mono { display: grid; }
   .cv-cols { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 56px; }
   .cv-side { margin-top: 0; }
   .cv-head h1 { font-size: 52px; }
   .cv-item, .cv-h, .cv-chips span { break-inside: avoid; }
   .cv-h { break-after: avoid; }
+  /* tighter spacing so the PDF fits on one A4 page */
+  .cv-head { padding-bottom: 20px; }
+  .cv-title { margin: 6px 0 12px; }
+  .cv-cols { padding-top: 24px; gap: 48px; }
+  .cv-cols section + section { margin-top: 24px; }
+  .cv-h { margin-bottom: 12px; }
+  .cv-summary { line-height: 1.5; }
+  .cv-item + .cv-item { margin-top: 14px; padding-top: 14px; }
+  .cv-org { margin: 2px 0 6px; }
+  .cv-pts { gap: 4px; }
+  .cv-pts li { line-height: 1.42; }
+  .cv-sub ~ .cv-sub { margin-top: 14px; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
 
