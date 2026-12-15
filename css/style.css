@@ -1345,13 +1345,6 @@ a.who-link:hover img { transform: scale(1.06); }
 .cs-headrow.is-solo { row-gap: 0; }
 .cs-headtext.is-under { margin-top: 20px; }
 /* Overview facts: a clean list instead of a flat tinted box */
-/* Overview facts: an open list, no card */
-.cs-meta { gap: 0; padding: 0; background: none; border: 0; border-radius: 0; box-shadow: none; }
-.cs-meta > div { padding: 18px 0; }
-.cs-meta > div:first-child { padding-top: 6px; }
-.cs-meta > div + div { border-top: 1px solid #f1ecf1; }
-.cs-meta .label { margin-bottom: 8px; font: 600 12px var(--inter); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-.cs-meta .cs-meta-val { margin: 0; font: 500 17px/1.45 var(--inter); color: #1a1a1a; }
 /* Screenshots look like screenshots: rounded, lifted, clearly clickable */
 .cs-figure img, .cs-gallery img { border-radius: 14px; box-shadow: 0 2px 6px rgba(40,20,60,.06), 0 22px 44px -18px rgba(40,20,60,.28); transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; }
 @media (hover: hover) {
