@@ -1270,7 +1270,7 @@ a.who-link:hover img { transform: scale(1.06); }
 @keyframes pvc-up { from { opacity: 0; transform: translateY(6px); } }
 .pvc-msg a { color: var(--accent-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .pvc-w { opacity: 0; animation: pvc-word .45s ease-out forwards; }
-@keyframes pvc-word { from { opacity: 0; filter: blur(3px); } to { opacity: 1; filter: none; } }
+@keyframes pvc-word { from { opacity: 0; } to { opacity: 1; } }
 .pvc-think { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 14.5px; }
 .pvc-think .pvc-orb { width: 22px; height: 22px; }
 

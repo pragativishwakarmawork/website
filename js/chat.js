@@ -31,7 +31,7 @@
     const words = (parent, str) => str.split(/(\s+)/).forEach((w) => {
       if (!w) return;
       if (!animate || /^\s+$/.test(w)) { parent.append(w); return; }
-      const s = el('span', 'pvc-w', w); s.style.animationDelay = (i++ * 45) + 'ms'; parent.append(s);
+      const s = el('span', 'pvc-w', w); s.style.animationDelay = (i++ * 45) + 'ms'; s.addEventListener('animationend', () => s.replaceWith(w), { once: true }); parent.append(s);
     });
     text.split('\n').forEach((line, li) => {
       if (li) node.append(document.createElement('br'));
