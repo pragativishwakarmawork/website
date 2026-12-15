@@ -52,6 +52,13 @@ Product concept (Mobile App)
 My role:
 Product design UX research
 View this project
+Portfolio rebuild + AI agent
+How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
+Project type:
+Personal product (Website + AI agent)
+My role:
+Product design AI-assisted build
+View this project
 Stash
 A craft companion that turns your existing supplies into your next creative project. Know what you have, discover what you can make, and spend less time buying more materials.
 Project type:
@@ -322,7 +329,7 @@ Résumé ↗
 === All work (https://pragativishwakarma.com/work) ===
 Work
 Products I’ve designed, built, or dreamed up — from working web apps to mobile concepts.
-All 5 Live 3 Web apps 2 Mobile apps 3
+All 6 Live 4 Web apps 3 Mobile apps 3
 # Project Type My role Status
 01
 Pinterest Randomiser A working web app that connects to Pinterest, lets you pick a board, and shows one random pin from it. Built to cut the scrolling and make starting easier.
@@ -343,11 +350,17 @@ UX Research, Interaction Design, UI Design
 Live
 →
 04
+Portfolio rebuild + AI agent How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
+Personal product (Website + AI agent)
+Product design, AI-assisted build
+Live
+→
+05
 Stash A craft companion that turns your existing supplies into your next creative project. Know what you have, discover what you can make, and spend less time buying more materials.
 Product build (Web App)
 Product ideation, UX strategy
 Coming soon
-05
+06
 Parcel One place to keep track of everything you've ordered. Bring deliveries from different stores together, see what's arriving and know what's paid, pending or on its way.
 Product concept (Mobile App)
 Product ideation, UX strategy
@@ -862,8 +875,8 @@ The biggest lesson was that good banking UX isn’t about putting every feature 
 Less searching. Clearer choices. More confident banking.
 Explore the prototype ↗
 Next project
-Pinterest Randomiser
-A working web app that connects to Pinterest, lets you pick a board, and shows one random pin from it. Built to cut the scrolling and make starting easier.
+Portfolio rebuild + AI agent
+How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
 Product design AI-assisted build
 View case study →
 
@@ -972,6 +985,168 @@ Next project
 Crave (food concierge app)
 A food discovery app that connects people with foodies who know the good spots. Less endless scrolling through restaurant listings, more personal recommendations worth trying.
 Product design UX research
+View case study →
+
+=== Case study: Rebuilding my portfolio with AI (https://pragativishwakarma.com/work/portfolio-rebuild/) ===
+← All work
+Rebuilding my portfolio with AI
+I redesigned this site, directed AI to build it, and ended up shipping something I couldn't before: an AI version of me that shows visitors around.
+01 Overview 02 Before 03 Goals 04 Working with AI 05 Decisions 06 The AI agent 07 What broke 08 Outcome
+01 Overview
+From a portfolio I couldn't touch to one I keep shaping
+This is the site you're on right now. I designed it, made every product call, and worked with AI to write the code.
+Along the way it grew from a portfolio into a small product: case studies, a Curiosity Journal, and an AI version of me that can chat, take you to the right page and even talk out loud.
+Project type
+Personal product · Website + AI agent
+My role
+Product design UX writing AI direction Testing
+Timeline
+About a week: 3 days designing in Framer, 4 days building
+Built with
+Claude Code Python HTML/CSS/JS GitHub Pages Cloudflare Claude API
+02 Where it started
+My first portfolio
+My first portfolio was dark, glassy and very purple: a 3D avatar of me, holographic stickers and glowing cards. It had my personality, and I still love parts of it.
+Old work section: glowing cards, placeholder text
+Old contact section: 3D avatar and stickers
+Why I rebuilt it
+01 The flow wasn't smooth
+Moving between work, my story and contact didn't feel natural.
+02 The execution felt dated
+Heavy effects and glow made it feel older than my current work.
+03 Dark-only was limiting
+One dark theme set the mood for everything and made long reading tiring.
+04 It didn't grow with me
+It showed screens, not how I think, research or build. There was less to show for what I can actually do.
+03 The goal
+Same personality, more room to grow
+01 I own it
+I can change anything myself, any time, without waiting on anyone.
+02 Calm to read
+Less glow, more space and a light theme that's easy on the eyes, mine included.
+03 Work first
+Real case studies with research, decisions and outcomes, not just thumbnails.
+04 Show how I think
+A Curiosity Journal, my timeline, my toolkit, and Duke, the real boss.
+Then
+Old home page
+Now
+New home page
+04 How I worked
+Me as the designer, AI as the developer
+I designed the new site in Framer in 3 days. Then I rebuilt it with Claude Code, an AI coding tool, by describing what I wanted, reviewing every result and pushing back when it wasn't right.
+Me AI
+Owns Design, direction and content Writing the code
+Decides What's good enough to ship Suggests options
+Tests On my real laptop and phone Checks pages at desktop and phone sizes
+When it's wrong "No, this isn't me" Redoes it
+My ground rules
+Only what I asked for
+No surprise changes to pages I didn't mention.
+Real logos only
+Brand logos come from the brands' own sites, never redrawn or copied from random places.
+Ask first
+Nothing gets published or deleted without my yes.
+Secrets stay mine
+Passwords and keys never go into the chat or the code.
+05 Key decisions
+The calls that shaped it
+Light and calm over dark and glowing
+Problem
+The old dark glassmorphism looked striking but was tiring to read for long.
+What I chose
+A cream grid background, one pink accent and quieter type. When a line on my About card "hurt my eyes", it became a simple row of words with dots.
+Fixing a scroll-past problem
+Problem
+One user scrolled straight past the Crave tabs and never saw the UI screens.
+What I chose
+Button-style tabs, "Step 1 of 4" labels and a Next button at the end of each tab, so it's clear there's more.
+Content separate from design
+Problem
+Editing the old site meant touching layout code.
+What I chose
+Every case study and journal entry is a simple text file. One command rebuilds the whole site, and my résumé PDF regenerates on one A4 page.
+Honest about what's ready
+Problem
+Placeholder projects make a portfolio feel unfinished.
+What I chose
+Clear LIVE and SOON labels, so visitors know what's ready to read.
+06 The AI agent
+From chatbot to guide
+The most "product" part of this project. I wanted visitors to be able to just ask me things, even when I'm not around.
+Version 1: a chatbot
+What it was
+A chat bubble that answered questions from my portfolio.
+My verdict
+"Too generic. The language is too formal. This is not me."
+Version 2: my voice
+What changed
+It learnt how I write from my own site: short lines, curious, a bit self-teasing. I banned phrases like "I'd be happy to" and "passionate about".
+Reference
+How talking to ChatGPT feels: a soft moving orb, words fading in, no bubbles around the AI's replies.
+Version 3: a guide
+Problem
+"It takes the user nowhere." Replies also came as one long paragraph.
+What I chose
+It now opens the exact page or section it's talking about, replies in short separate messages, lives in the navbar and has a voice mode.
+Chat: short replies, with buttons that take you there
+Voice mode: it talks back in a natural voice
+Guardrails I set
+It says it's AI
+"The AI version · might get things wrong" is always visible, and it's honest if asked.
+Only what's true
+It answers from my portfolio only. Anything else, like salary or availability, goes to my email.
+A budget cap
+A $5 monthly limit. A chat costs less than a cent, and the spoken voice is free.
+Key stays secret
+My API key lives on a small server, never in the website's code.
+07 What broke
+What went wrong, and what it taught me
+"Duke is my dog"
+What happened
+The AI described Duke as a dog. He's a cat.
+Lesson
+An AI is only as true as what you give it. Now it only knows what's actually on my site.
+Blurry words on iPhone
+What happened
+The word-by-word fade looked great on desktop but left words stuck blurred in Safari.
+Lesson
+Test on the real device, not just a resized browser.
+A voice you couldn't hear
+What happened
+Spoken replies stayed silent until you pressed the volume button. With the mic on, phones treat sound like a phone call.
+Lesson
+Voice design is also sound design. Where the sound plays matters as much as what it says.
+"Pragati is…"
+What happened
+It kept talking about me in the third person instead of saying "I".
+Lesson
+Tone needs examples, not adjectives. Showing it how I talk worked better than describing it.
+08 Outcome
+What I ended up shipping
+A site I own
+I can update anything myself in minutes.
+Real case studies
+Three full case studies and a Curiosity Journal.
+An AI version of me
+It chats, guides visitors to the right page and talks out loud, in my voice.
+Built in about a week
+3 days of design, 4 days of building and testing.
+The AI agent on a phone
+Reflection & takeaways
+When AI writes the code, the design work doesn't shrink. It moves to deciding, describing and saying no.
+The hardest part wasn't building. It was knowing what "right" looks like and explaining it clearly enough to get there. Every "this is not me" moment made the site more mine.
+Takeaways
+01 Taste is the job
+AI gets you options fast. Choosing the right one is still the design work.
+02 Real devices, real people
+Most of my best fixes came from a real phone or a real user scrolling past something.
+03 Small product, real decisions
+Even a portfolio chatbot needed honesty, guardrails and a budget.
+Next project
+Pinterest Randomiser
+A working web app that connects to Pinterest, lets you pick a board, and shows one random pin from it. Built to cut the scrolling and make starting easier.
+Product design AI-assisted build
 View case study →
 
 === Curiosity Journal: I Had Three Hours and an Aircraft Wing to Stare At. (https://pragativishwakarma.com/journal) ===
@@ -1377,3 +1552,13 @@ And now I can’t look at a burger without thinking about information hierarchy.
     - https://pragativishwakarma.com/work/pinterest-randomiser/#challenges : What I had to figure out
     - https://pragativishwakarma.com/work/pinterest-randomiser/#working-product : See it in action
     - https://pragativishwakarma.com/work/pinterest-randomiser/#whats-next : Future iterations
+- https://pragativishwakarma.com/work/portfolio-rebuild/ : Case study: Rebuilding my portfolio with AI
+    - https://pragativishwakarma.com/work/portfolio-rebuild/#overview : From a portfolio I couldn't touch to one I keep shaping
+    - https://pragativishwakarma.com/work/portfolio-rebuild/#before : My first portfolio
+    - https://pragativishwakarma.com/work/portfolio-rebuild/#goals : Same personality, more room to grow
+    - https://pragativishwakarma.com/work/portfolio-rebuild/#ai : Me as the designer, AI as the developer
+    - https://pragativishwakarma.com/work/portfolio-rebuild/#decisions : The calls that shaped it
+    - https://pragativishwakarma.com/work/portfolio-rebuild/#agent : From chatbot to guide
+    - https://pragativishwakarma.com/work/portfolio-rebuild/#broke : What went wrong, and what it taught me
+    - https://pragativishwakarma.com/work/portfolio-rebuild/#outcome : What I ended up shipping
+    - https://pragativishwakarma.com/work/portfolio-rebuild/#reflection : Reflection & takeaways

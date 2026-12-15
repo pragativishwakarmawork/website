@@ -1334,3 +1334,51 @@ a.who-link:hover img { transform: scale(1.06); }
   .pvc-w { animation: none; opacity: 1; }
 }
 @media print { .pvc-launch, .pvc-panel { display: none !important; } }
+
+/* ---------- Case study template polish ---------- */
+/* Hero: tighter title, even rhythm, no empty button row */
+.cs-hero-copy h1 { margin: 0 0 22px; line-height: 1.04; letter-spacing: -.01em; }
+.cs-hero-copy p { max-width: 34em; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.55; }
+.cs-links:empty { display: none; }
+/* Breathing room: lead → body, title → intro */
+.cs-text.cs-after-lead { margin-top: 28px; }
+.cs-headrow.is-solo { row-gap: 0; }
+.cs-headtext.is-under { margin-top: 20px; }
+/* Overview facts: a clean list instead of a flat tinted box */
+/* Overview facts: an open list, no card */
+.cs-meta { gap: 0; padding: 0; background: none; border: 0; border-radius: 0; box-shadow: none; }
+.cs-meta > div { padding: 18px 0; }
+.cs-meta > div:first-child { padding-top: 6px; }
+.cs-meta > div + div { border-top: 1px solid #f1ecf1; }
+.cs-meta .label { margin-bottom: 8px; font: 600 12px var(--inter); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.cs-meta .cs-meta-val { margin: 0; font: 500 17px/1.45 var(--inter); color: #1a1a1a; }
+/* Screenshots look like screenshots: rounded, lifted, clearly clickable */
+.cs-figure img, .cs-gallery img { border-radius: 14px; box-shadow: 0 2px 6px rgba(40,20,60,.06), 0 22px 44px -18px rgba(40,20,60,.28); transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; }
+@media (hover: hover) {
+  .cs-figure img:hover, .cs-gallery img:hover { transform: translateY(-4px); box-shadow: 0 2px 6px rgba(40,20,60,.08), 0 32px 60px -18px rgba(40,20,60,.36); }
+}
+.cs-gallery { display: grid; gap: 28px; }
+.cs-gallery.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cs-gallery figure { margin: 0; display: flex; flex-direction: column; }
+.cs-gallery figure .label { margin: 0 0 12px; color: var(--accent-ink, var(--accent)); }
+.cs-gallery img { display: block; width: 100%; height: auto; cursor: zoom-in; background: #fff; }
+.cs-gallery figcaption { margin-top: 14px; font: 400 14px/1.5 var(--inter); color: var(--muted); }
+.cs-gallery img:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.cs-gallery.is-panels { padding: clamp(20px, 4vw, 48px); border-radius: 28px; background: var(--accent-soft); max-width: 980px; }
+.cs-gallery.is-panels img { border-radius: 22px; }
+/* Outcome: results on the left, phone on the right */
+.cs-showcase { display: grid; grid-template-columns: 1fr 340px; gap: 56px; align-items: center; }
+.cs-showcase .decisions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cs-showcase figure { margin: 0; text-align: center; }
+.cs-showcase .phone-frame img { cursor: zoom-in; }
+.cs-showcase figcaption { margin-top: 16px; font: 400 14px var(--inter); color: var(--muted); }
+@media (max-width: 860px) {
+  .cs-gallery.cols-2, .cs-showcase, .cs-showcase .decisions { grid-template-columns: 1fr; }
+  .cs-showcase figure { max-width: 300px; margin-inline: auto; }
+}
+@media (prefers-reduced-motion: reduce) { .cs-figure img, .cs-gallery img { transition: none; } }
+.cs-gallery.is-compare img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+.cs-showcase { grid-template-columns: minmax(0, 1fr) 300px; gap: 72px; max-width: 980px; }
+.cs-showcase .decisions { grid-template-columns: 1fr; gap: 12px; }
+.cs-showcase .decision { padding: 22px 26px; }
+.cs-showcase .decision h4 { margin-top: 0; }
