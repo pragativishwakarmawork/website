@@ -14,7 +14,7 @@
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
 
   // Reply text → DOM, turning only site links and the email into links (never raw HTML).
-  const linkRe = new RegExp('(https://(?:www\\.)?pragativishwakarma\\.com[^\\s)]*|' + EMAIL.replace(/\./g, '\\.') + ')', 'g');
+  const linkRe = new RegExp('((?:https://)?(?:www\\.)?pragativishwakarma\\.com(?:/[^\\s)]*)?|' + EMAIL.replace(/\./g, '\\.') + ')', 'g');
   function richText(node, text) {
     text.split('\n').forEach((line, i) => {
       if (i) node.append(document.createElement('br'));
@@ -22,7 +22,7 @@
         if (j % 2 === 0) { if (part) node.append(part); return; }
         const href = part.replace(/[.,!?]+$/, ''), tail = part.slice(href.length);
         const a = el('a', null, href === EMAIL ? EMAIL : href.replace(/^https:\/\/(www\.)?/, ''));
-        a.href = href === EMAIL ? 'mailto:' + EMAIL : href;
+        a.href = href === EMAIL ? 'mailto:' + EMAIL : (href.startsWith('http') ? href : 'https://' + href);
         node.append(a); if (tail) node.append(tail);
       });
     });
