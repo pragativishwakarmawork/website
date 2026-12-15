@@ -537,3 +537,18 @@ document.querySelectorAll('.cv-actions a[download]').forEach((link) => {
     }
   });
 });
+
+/* Outside the pixels: "View all" opens every artwork in one grid */
+const gsAll = document.querySelector('.gs-all');
+if (gsAll) {
+  document.querySelector('.gs-all-btn')?.addEventListener('click', () => gsAll.showModal());
+  gsAll.querySelector('.ga-close').addEventListener('click', () => gsAll.close());
+  gsAll.addEventListener('click', (e) => { if (e.target === gsAll) gsAll.close(); });
+}
+
+/* Phones: no native video controls in the lightbox (their overlay never hides and a tap outside closes the viewer).
+   Tap the video itself to pause / play instead. */
+if (matchMedia('(hover: none)').matches) {
+  lbVid.removeAttribute('controls');
+  lbVid.addEventListener('click', (e) => { e.stopPropagation(); if (lbVid.paused) lbVid.play().catch(() => {}); else lbVid.pause(); });
+}

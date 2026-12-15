@@ -1146,3 +1146,24 @@ a.who-link:hover img { transform: scale(1.06); }
   .cs-strip figure { flex: 0 0 46%; scroll-snap-align: start; }
 }
 @media (prefers-reduced-motion: reduce) { .cs-strip img { transition: none; } }
+
+/* Case studies on phones: swipeable screens, no live demo frame, even success-target cards */
+@media (max-width: 860px) {
+  .tab-panel { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 24px 14px 20px; min-width: 0; }
+  .tab-copy { min-width: 0; }
+  .tab-phones { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding: 4px 2px 10px; margin: 0 -4px; min-width: 0; }
+  .tab-phones figure { flex: 0 0 70%; width: auto; max-width: 260px; scroll-snap-align: center; }
+  .demo-phone { display: none; }
+  .demo { gap: 0; }
+  .targets-wrap { padding: 20px; }
+  .targets { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .target { padding: 18px 16px; }
+  .target-v { font-size: 28px; }
+  .target-t { font-size: 14px; overflow-wrap: break-word; }
+}
+@media (max-width: 400px) { .targets { grid-template-columns: minmax(0, 1fr); } }
+/* Footer illustration links to the "me + Duke" polaroid on the About page */
+.footer-art .girl-link { display: contents; }
+.footer-art .girl-link .girl { cursor: pointer; transition: scale .3s; }
+@media (hover: hover) { .footer-art .girl-link:hover .girl { scale: 1.02; } }
+#me-and-duke { scroll-margin-top: 120px; }

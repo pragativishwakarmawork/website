@@ -196,7 +196,7 @@
   const kick = () => { if (animate && visible && !raf) raf = requestAnimationFrame(loop); };
 
   const onMove = (e) => {
-    if (frozen) return;
+    if (frozen || e.pointerType !== 'mouse') return; // phones/tablets: no bulge under the finger
     target.cx = e.clientX; target.cy = e.clientY; target.active = true;
     lastMove = performance.now();
     kick();

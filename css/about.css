@@ -219,3 +219,27 @@
 .wb-out { position: absolute; top: .7cqw; right: .9cqw; font: 600 clamp(13px, 1.3cqw, 17px)/1 var(--urbanist); opacity: .45; transition: opacity .2s, translate .2s; }
 .wb-note.is-linked:hover .wb-out { opacity: 1; translate: 2px -2px; }
 @media (max-width: 860px) { .wb-out { top: 9px; right: 11px; font-size: 15px; } }
+
+/* "View all": every artwork in one scrollable grid */
+.gs-btns { align-items: center; }
+.gs-all-btn { margin-right: 6px; }
+.gs-all { width: min(1200px, 100vw - 32px); max-width: none; height: min(90vh, 100dvh - 32px); max-height: none; padding: 0; border: 0; border-radius: 24px; background: #fff; overflow: hidden; box-shadow: 0 30px 80px rgba(20,12,22,.35); }
+.gs-all[open] { display: flex; flex-direction: column; animation: lb-in .25s ease; }
+.gs-all::backdrop { background: rgba(20,12,22,.7); }
+.ga-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 22px; border-bottom: 1px solid #eee7ee; }
+.ga-head h3 { margin: 0; font: 700 22px var(--syne); }
+.ga-head h3 span { margin-left: 8px; font: 500 13px var(--dm); color: var(--muted); }
+.ga-close { width: 42px; height: 42px; border: 0; border-radius: 50%; background: #f4f0f4; font: 400 26px/1 var(--inter); color: var(--ink); cursor: pointer; }
+.ga-close:hover { background: var(--ink); color: #fff; }
+.ga-grid { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; padding: 18px 22px 26px; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); grid-auto-rows: max-content; gap: 12px; align-content: start; }
+.ga-cell { position: relative; margin: 0; border-radius: 14px; overflow: hidden; background: #f4f0f4; }
+.ga-cell img, .ga-cell video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; cursor: zoom-in; transition: scale .4s cubic-bezier(.2,.8,.2,1); }
+.ga-cell:hover img, .ga-cell:hover video { scale: 1.04; }
+.ga-cell figcaption { position: absolute; left: 8px; bottom: 8px; max-width: calc(100% - 16px); padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.92); font: 600 12px var(--urbanist); color: var(--ink); }
+@media (max-width: 860px) {
+  .gs-all { width: 100vw; height: 100dvh; border-radius: 0; }
+  .ga-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 12px 12px 24px; }
+  .ga-cell { border-radius: 10px; }
+  .ga-cell figcaption { display: none; }
+  .gs-ctrl { flex-wrap: wrap; }
+}

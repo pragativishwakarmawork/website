@@ -80,15 +80,12 @@ document.querySelectorAll('[data-clutter]').forEach((pile) => {
   pile.addEventListener('focusout', (e) => { if (!pile.contains(e.relatedTarget)) gather(); });
 });
 
-// No hover on touch screens: open the pile up by itself once it scrolls into view
+// No hover on touch screens: the pile opens as it scrolls into the middle of the screen and closes again as it leaves
 if (matchMedia('(hover: none)').matches && 'IntersectionObserver' in window) {
   document.querySelectorAll('[data-clutter]').forEach((pile) => {
     const io = new IntersectionObserver((entries) => {
-      if (entries.some(e => e.isIntersecting)) {
-        io.disconnect();
-        setTimeout(() => pile.classList.add('is-spread'), 450);
-      }
-    }, { threshold: 0.5 });
+      entries.forEach((e) => pile.classList.toggle('is-spread', e.isIntersecting));
+    }, { rootMargin: '-35% 0px -25% 0px' });
     io.observe(pile);
   });
 }
