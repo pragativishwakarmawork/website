@@ -1084,11 +1084,11 @@ a.who-link:hover img { transform: scale(1.06); }
 }
 @media print {
   /* The PDF is the live résumé sheet: same desktop two-column layout, scaled to fit A4 */
-  @page { size: A4; margin: 9mm 0; }
+  @page { size: A4; margin: 9mm 12mm; }
   html, body { background: #fff; }
   .nav, .footer, .cv-bar, .cursor-label, .hero-grid, .note-window, .lightbox { display: none !important; }
   .cv-page { padding: 0; background: #fff; overflow: visible; }
-  .cv-sheet { width: 1040px; zoom: .62; margin: 0 auto; padding: 0 60px; border-radius: 0; box-shadow: none; }
+  .cv-sheet { width: 1067px; zoom: .66; margin: 0; padding: 0; border-radius: 0; box-shadow: none; }
   .cv-mono { display: grid; }
   .cv-cols { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 56px; }
   .cv-side { margin-top: 0; }
