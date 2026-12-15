@@ -252,7 +252,7 @@ lightbox.className = 'lightbox';
 lightbox.innerHTML = '<button class="lb-close" type="button" aria-label="Close">×</button>'
   + '<button class="lb-arrow lb-prev" type="button" aria-label="Previous image">←</button>'
   + '<figure class="lb-fig"><img class="lb-img" alt=""><video class="lb-img lb-vid" muted loop playsinline controls hidden></video><figcaption class="lb-cap"></figcaption><p class="lb-count" aria-live="polite"></p></figure>'
-  + '<button class="lb-arrow lb-next" type="button" aria-label="Next image">→</button>';
+  + '<button class="lb-arrow lb-next" type="button" aria-label="Next image">→\uFE0E</button>';
 document.body.appendChild(lightbox);
 const lbImg = lightbox.querySelector('img.lb-img'), lbVid = lightbox.querySelector('.lb-vid'), lbCap = lightbox.querySelector('.lb-cap'), lbCount = lightbox.querySelector('.lb-count');
 let lbGroup = [], lbIndex = 0;
@@ -432,7 +432,7 @@ if (pile) {
 // Case studies: give every interactive thing a cursor hint, unless it already has one
 if (document.querySelector('.case-study')) {
   const hint = (sel, text) => document.querySelectorAll(sel).forEach((el) => { if (!el.hasAttribute('data-cursor')) el.setAttribute('data-cursor', text); });
-  hint('main a[target="_blank"]', 'Opens in a new tab ↗');
+  hint('main a[target="_blank"]', 'Opens in a new tab ↗\uFE0E');
   hint('main a[href^="#"]', 'Jump to this section');
   hint('main [role="tab"]', 'Switch tab');
   hint('main [data-template]', 'Click to open');
