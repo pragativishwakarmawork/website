@@ -1182,3 +1182,12 @@ a.who-link:hover img { transform: scale(1.06); }
 @media (max-width: 860px) { .tool-chip { font-size: 12px; padding: 5px 10px 5px 6px; } .tool-ico { width: 20px; height: 20px; } }
 .tool-ico { display: flex; align-items: center; justify-content: center; }
 .tool-ico img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+/* About card: calmer supporting words + bare logo row */
+.words-line { margin: 0; font: 500 17px/1.6 var(--urbanist); color: #3a3a3a; }
+.words-line i { margin: 0 4px; font-style: normal; color: var(--accent); }
+.tool-logos { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
+.tool-logos li { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; transition: translate .2s; }
+.tool-logos li:hover { translate: 0 -3px; }
+.tool-logos img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; }
+@media (max-width: 860px) { .words-line { font-size: 15px; } .words-line i { margin: 0 2px; } .tool-logos { gap: 14px; } .tool-logos li { width: 24px; height: 24px; } }
+.words-line span { white-space: nowrap; }
