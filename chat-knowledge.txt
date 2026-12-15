@@ -1327,3 +1327,53 @@ And now I can’t look at a burger without thinking about information hierarchy.
 - Waiting for snacks. (Duke looking up with big yellow eyes)
 - Ready for the client walk. (Duke in a harness, held in my arms)
 - Me + the real boss. (Me hugging Duke, both of us very happy)
+
+=== Places I can take visitors (the only valid URLs for the show_page tool) ===
+- https://pragativishwakarma.com/ : Home
+    - https://pragativishwakarma.com/#work : Highlighted work
+- https://pragativishwakarma.com/about : About me
+    - https://pragativishwakarma.com/about#bio : A little about me
+    - https://pragativishwakarma.com/about#toolkit : My toolkit.
+    - https://pragativishwakarma.com/about#timeline : The timeline
+    - https://pragativishwakarma.com/about#duke-files : Meet the real boss.
+    - https://pragativishwakarma.com/about#outside-the-pixels : Outside the pixels.
+    - https://pragativishwakarma.com/about#curiosity : Currently curious about
+- https://pragativishwakarma.com/work : All work
+- https://pragativishwakarma.com/resume : Résumé
+- https://pragativishwakarma.com/journal : Curiosity Journal
+- https://pragativishwakarma.com/work/crave/ : Case study: Crave: The Human Way to Discover Food
+    - https://pragativishwakarma.com/work/crave/#overview : Meet Crave
+    - https://pragativishwakarma.com/work/crave/#background : Project background & goal
+    - https://pragativishwakarma.com/work/crave/#research : Understanding food discovery
+    - https://pragativishwakarma.com/work/crave/#users : Two audiences. Two sets of needs. One shared interest in great food.
+    - https://pragativishwakarma.com/work/crave/#needs : Pain points & primary needs
+    - https://pragativishwakarma.com/work/crave/#pov : From user needs to design opportunities
+    - https://pragativishwakarma.com/work/crave/#definition : A platform built around people, not just places
+    - https://pragativishwakarma.com/work/crave/#ia : Mapping the experience
+    - https://pragativishwakarma.com/work/crave/#experiences : Designing the key experiences
+    - https://pragativishwakarma.com/work/crave/#identity : Giving Crave a visual identity
+    - https://pragativishwakarma.com/work/crave/#build : From screens to an interactive experience
+    - https://pragativishwakarma.com/work/crave/#testing : Test, feedback & iteration
+    - https://pragativishwakarma.com/work/crave/#changes : From feedback to 3 design changes
+    - https://pragativishwakarma.com/work/crave/#outcome : Features & intended value
+    - https://pragativishwakarma.com/work/crave/#reflection : Reflection & takeaways
+- https://pragativishwakarma.com/work/hdfc-ux-refresh/ : Case study: UX Refresh for HDFC Bank
+    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#overview : Overview
+    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#problem : Problem statement
+    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#heard : What I heard
+    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#users : Understanding the users
+    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#flow : User flow
+    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#navigation : Identifying the navigation problems
+    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#proposed : From existing to proposed
+    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#new-app : How it compares with the new app
+    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#improvements : Key design improvements
+    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#reflection : Reflection
+    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#takeaway : Takeaway
+- https://pragativishwakarma.com/work/pinterest-randomiser/ : Case study: Pinterest Randomiser
+    - https://pragativishwakarma.com/work/pinterest-randomiser/#overview : Meet Pinterest Randomiser
+    - https://pragativishwakarma.com/work/pinterest-randomiser/#problem : Too many pins. Too little doing.
+    - https://pragativishwakarma.com/work/pinterest-randomiser/#product-experience : From board to random pick
+    - https://pragativishwakarma.com/work/pinterest-randomiser/#under-the-hood : Building the experience
+    - https://pragativishwakarma.com/work/pinterest-randomiser/#challenges : What I had to figure out
+    - https://pragativishwakarma.com/work/pinterest-randomiser/#working-product : See it in action
+    - https://pragativishwakarma.com/work/pinterest-randomiser/#whats-next : Future iterations
