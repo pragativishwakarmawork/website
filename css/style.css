@@ -1191,3 +1191,26 @@ a.who-link:hover img { transform: scale(1.06); }
 .tool-logos img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; }
 @media (max-width: 860px) { .words-line { font-size: 15px; } .words-line i { margin: 0 2px; } .tool-logos { gap: 14px; } .tool-logos li { width: 24px; height: 24px; } }
 .words-line span { white-space: nowrap; }
+
+/* case study: grouped parts, feedback changes, old/new app comparison */
+.cs-part { display: grid; gap: 40px; margin-top: 44px !important; scroll-margin-top: 100px; }
+.cs-part > * { margin-top: 0; margin-bottom: 0; min-width: 0; }
+.cs-title.cs-part-title { font-size: clamp(25px, 2.3vw, 31px); line-height: 1.2; }
+.cs-num .change-eyebrow { margin-left: 0; }
+.change { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: center; }
+.change + .change { border-top: 1px solid #eee9e6; padding-top: 40px; }
+.change-copy > * { margin: 0; }
+.change-copy .cs-sub { margin: 8px 0 16px; }
+.change-copy blockquote { margin: 0 0 16px; padding: 16px 18px; border-radius: 16px; background: var(--accent-soft); font: italic 400 17px/1.5 var(--inter); color: #3a3a3a; }
+.change-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 230px)); gap: 24px; }
+.change-pair figure { margin: 0; }
+.change-pair figcaption { margin-top: 12px; font: 400 14px/1.4 var(--inter); color: var(--muted); text-align: center; }
+.access-note.old-app { margin: 0; }
+.access-note.old-app a, #new-app .cs-text a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.old-pill { margin-top: 12px; }
+#new-app { scroll-margin-top: 110px; }
+@media (max-width: 900px) {
+  .cs-part { gap: 30px; margin-top: 30px !important; }
+  .change { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .change-pair { gap: 14px; }
+}
