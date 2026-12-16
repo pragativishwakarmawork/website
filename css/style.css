@@ -616,7 +616,7 @@ a.who-link:hover img { transform: scale(1.06); }
 
 .cs-headrow { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: start; }
 .cs-headrow.is-solo { grid-template-columns: 1fr; }
-.cs-headrow.is-solo .cs-title { max-width: 900px; }
+.cs-title { text-wrap: balance; } /* headings use the full content width; long ones split evenly */
 .cs-title { margin: 0; font-size: clamp(34px, 3.4vw, 46px); line-height: 1.12; }
 .cs-headtext { padding-top: 34px; }
 .cs-text { max-width: none; margin: 0 0 16px; font: 400 18px/1.65 var(--inter); color: #3a3a3a; }
