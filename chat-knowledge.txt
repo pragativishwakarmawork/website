@@ -40,35 +40,35 @@ MOTTO:
 psst, hover me ↗
 Highlighted work
 Pinterest Randomiser
-A working web app that connects to Pinterest, lets you pick a board, and shows one random pin from it. Built to cut the scrolling and make starting easier.
+I save way too many pins and act on very few. So I built a web app that picks one random pin from your board, so you can stop scrolling and start making.
 Project type:
 Product build (Web App)
 My role:
 Product design AI-assisted build
 View this project
 AI agent + portfolio rebuild
-How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
+I redesigned and rebuilt this portfolio with AI as my developer, and ended up with an AI version of me that chats, shows you around and talks.
 Project type:
 Personal product (Website + AI agent)
 My role:
 Product design AI-assisted build
 View this project
 Crave (food concierge app)
-A food discovery app that connects people with foodies who know the good spots. Less endless scrolling through restaurant listings, more personal recommendations worth trying.
+A food discovery app that connects you with foodies who actually know the good spots. Less scrolling through listings, more asking someone who's been there.
 Project type:
 Product concept (Mobile App)
 My role:
 Product design UX research
 View this project
 Stash
-A craft companion that turns your existing supplies into your next creative project. Know what you have, discover what you can make, and spend less time buying more materials.
+You probably already have the supplies for your next craft project. Stash shows you what you have and what you can make with it, before you go and buy more.
 Project type:
 Product build (Web App)
 My role:
 Product ideation UX strategy
 Coming soon
 Parcel
-One place to keep track of everything you've ordered. Bring deliveries from different stores together, see what's arriving and know what's paid, pending or on its way.
+All your orders from different stores in one place. See what's arriving, what's paid and what's still pending, without opening every store's app.
 Project type:
 Product concept (Mobile App)
 My role:
@@ -91,7 +91,7 @@ Human design projectors (coming soon)
 5 items, 4 open to read
 Pragati Vishwakarma
 Product Designer · Creative Thinker
-I have a habit of getting curious about the most unexpected things — how things work, why they're designed a certain way, and what makes people tick. Between design, art and the occasional rabbit hole, I'm always finding new things to look at a little differently.
+I get curious about the most unexpected things. How does this work? Why is it designed like that? What makes people tick? Between design, art and the occasional rabbit hole, there's always something new I want to figure out.
 Supporting words
 Empathy · Curiosity · Creative problem-solving · Attention to detail
 Toolkit
@@ -152,7 +152,7 @@ Claude
 Cursor
 04 Timeline
 The timeline
-Follow the thread: where I studied, where I've worked, and a few moments I'm proud of.
+Follow the thread: where I studied, where I've worked, and a few moments I'm really proud of.
 Education Computer Science Bachelor's in Computer Science Where it started
 Investiture ceremony, 2022
 Fine Arts Society
@@ -322,7 +322,7 @@ Some of these turn into journal entries.
 Read the Curiosity Journal →
 08 That's all (for now)
 That's a little bit of me. What's a little bit of you?
-Have something interesting in mind? I'd love to hear about it.
+Found something interesting? Tell me, I'd love to hear about it.
 Email me ↗
 See my work
 Résumé ↗
@@ -333,19 +333,19 @@ Products I’ve designed, built, or dreamed up — from working web apps to mobi
 All 6 Live 4 Web apps 3 Mobile apps 3
 # Project Type My role Status
 01
-Pinterest Randomiser A working web app that connects to Pinterest, lets you pick a board, and shows one random pin from it. Built to cut the scrolling and make starting easier.
+Pinterest Randomiser I save way too many pins and act on very few. So I built a web app that picks one random pin from your board, so you can stop scrolling and start making.
 Product build (Web App)
 Product design, AI-assisted build
 Live
 →
 02
-AI agent + portfolio rebuild How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
+AI agent + portfolio rebuild I redesigned and rebuilt this portfolio with AI as my developer, and ended up with an AI version of me that chats, shows you around and talks.
 Personal product (Website + AI agent)
 Product design, AI-assisted build
 Live
 →
 03
-Crave (food concierge app) A food discovery app that connects people with foodies who know the good spots. Less endless scrolling through restaurant listings, more personal recommendations worth trying.
+Crave (food concierge app) A food discovery app that connects you with foodies who actually know the good spots. Less scrolling through listings, more asking someone who's been there.
 Product concept (Mobile App)
 Product design, UX research
 Live
@@ -357,12 +357,12 @@ UX Research, Interaction Design, UI Design
 Live
 →
 05
-Stash A craft companion that turns your existing supplies into your next creative project. Know what you have, discover what you can make, and spend less time buying more materials.
+Stash You probably already have the supplies for your next craft project. Stash shows you what you have and what you can make with it, before you go and buy more.
 Product build (Web App)
 Product ideation, UX strategy
 Coming soon
 06
-Parcel One place to keep track of everything you've ordered. Bring deliveries from different stores together, see what's arriving and know what's paid, pending or on its way.
+Parcel All your orders from different stores in one place. See what's arriving, what's paid and what's still pending, without opening every store's app.
 Product concept (Mobile App)
 Product ideation, UX strategy
 Coming soon
@@ -431,13 +431,13 @@ Validated designs through usability testing, aligning content quality and the pr
 === Case study: Crave: The Human Way to Discover Food (https://pragativishwakarma.com/work/crave/) ===
 ← All work
 Crave: The Human Way to Discover Food
-Find food recommendations from real people, not just endless listings.
+Food recommendations from real people, not endless listings.
 Try the prototype ↗ Feedback form ↗
 01 Overview 02 Research 03 Strategy 04 Design 05 Testing 06 Outcome
 01 Overview
 Meet Crave
-Crave is a food discovery concept that connects people looking for their next great meal with food enthusiasts who know where to find it.
-Built around the idea that great food recommendations are often shared between people, Crave explores a more personal approach to discovering places to eat.
+Crave connects people looking for their next great meal with food lovers who already know where to find it.
+Think about how you find your best food spots. Usually, a person told you. I wanted to see what an app would look like if it started there.
 Project type
 Product Design · Mobile Application
 My role
@@ -448,17 +448,17 @@ Research
 User Interviews Competitive Analysis
 Project background & goal
 The problem
-Finding somewhere good to eat often means navigating endless restaurant listings, ratings and reviews. Despite having access to more options than ever, discovering a place that genuinely matches our preferences can still feel overwhelming.
+Finding somewhere good to eat usually means scrolling through listings, ratings and reviews. We have more options than ever, and it's still overwhelming to find a place that feels right for you.
 The goal
 To explore a more personal approach to food discovery by connecting food seekers with food enthusiasts who can offer recommendations based on their knowledge, experiences and preferences.
 02 Research
 Understanding food discovery
-I explored how people discover restaurants, what influences their food choices and where they turn when looking for recommendations.
-Through user interviews and competitive analysis, I examined both sides of the experience: people seeking recommendations and food enthusiasts who enjoy sharing them. The research helped inform the opportunity for a platform built around people, rather than restaurant listings alone.
+I wanted to know how people find restaurants, what they base their food choices on, and who they ask when they need a recommendation.
+So I did user interviews and a competitive analysis, and looked at both sides: people who want recommendations, and food lovers who enjoy giving them. That's what pointed me to a platform built around people, not just listings.
 Competitive analysis
-I reviewed existing platforms to understand how they approach food discovery, recommendations, reviews and community.
+I went through the apps people already use, to see how each one handles discovery, recommendations, reviews and community.
 What I wanted to understand
-Where do existing experiences help users make decisions, and where could a more personal recommendation experience add value?
+Where do these apps already help people decide? And where would a more personal recommendation make a real difference?
 Platform Key offerings Gaps identified
 Zomato Ratings, menus, dine-in/delivery options No personalized or conversation-based discovery
 Google Maps Crowdsourced reviews and location data Too broad, not curated for food experiences
@@ -466,13 +466,13 @@ TripAdvisor Travel-friendly food lists and tourist recs Generic, lacks personal 
 Airbnb Experiences Local hosts and food events Not scalable, focused on premium, pre-planned outings
 EatWith Home dining and curated meals with locals Limited access, expensive, not designed for spontaneous discovery
 Swiggy Dineout Restaurant offers, table bookings, reviews Deal-driven, lacks emotional or conversational food matching
-Two audiences. Two sets of needs. One shared interest in great food.
+Two kinds of people. One shared love for great food.
 Food Seeker
-Someone looking for relevant food recommendations and new places to explore, without spending too much time comparing endless options.
+Someone who wants good recommendations and new places to try, without spending ages comparing options.
 Food Guide
-A food enthusiast who enjoys discovering places, sharing recommendations and helping others find great food.
+A food lover who enjoys finding places, sharing them and helping other people eat well.
 Personas
-I created two personas based on real-world behaviours and gaps observed during research.
+I made two personas from the behaviours and gaps I noticed in the research.
 Arjun Mehta
 Age 35
 Location Mumbai (frequent traveller)
@@ -521,23 +521,23 @@ Primary need
 Dining that feels social, not transactional: companionship options to reduce the isolation of solo dining.
 03 Strategy
 From user needs to design opportunities
-These observations helped translate user needs into opportunities for the product.
+Here's how those needs turned into ideas for the product.
 Point of view
 While food seekers need recommendations that feel relevant and trustworthy , food guides need a meaningful way to showcase their knowledge and connect with others .
-Key insight None of these apps allow users to talk to real food lovers based on mood, vibe or social comfort. Crave introduces a conversation-first approach, turning food discovery into a shared human experience.
+Key insight None of the apps I looked at let you talk to real food lovers based on your mood, the vibe you want or how social you feel. Crave starts with that conversation.
 Plan of action
 Conversation-First Design Mood-Based Discovery Human-Centered Flow Foodie Profile Focus Verified Recommendations Companion Booking Option Minimal Clutter Fewer Clicks Quick Access to Chat/Hire Trust Signals Embedded Organized Layouts Clean Visual Hierarchy Badge System for Credibility Save & Share Picks
 A platform built around people, not just places
 Crave brings together two user groups with complementary needs.
 For Food Seekers
-Discover food guides, explore their profiles, connect with them and receive restaurant recommendations.
+Find food guides, look through their profiles, talk to them and get restaurant recommendations.
 For Food Guides
-Showcase food interests, establish credibility and share recommendations with people looking for them.
-Hypothesis If food seekers can connect with food enthusiasts who understand their preferences, discovering new places could become more relevant and personal.
-For food guides, a dedicated platform could create a meaningful way to share their knowledge and build connections around food.
+Show what you're into, build credibility and share your spots with people who are looking.
+Hypothesis If people can talk to a food lover who gets their taste, finding new places could feel a lot more personal.
+And guides get a proper place to share what they know and meet people through food.
 A guess to test, not a result.
 Mapping the experience
-With two distinct user groups, the information architecture needed to support two connected experiences without making the app difficult to navigate. I structured Crave around five primary destinations.
+Two groups means two journeys in one app, and I didn't want that to make it confusing. So I kept everything under five main destinations.
 01 Home
 02 Explore
 03 Chats
@@ -618,8 +618,8 @@ Saved picks
 Your profile and activity
 Back to Discover ↺
 Giving Crave a visual identity
-Crave’s visual direction was designed to feel warm, energetic and approachable, reflecting the social and personal nature of food discovery.
-The identity brings together a distinctive orange palette, expressive typography and a clean mobile interface. The aim was to create a recognisable brand without letting the visual elements get in the way of the experience.
+Finding food is a warm, social thing, so I wanted Crave to feel like that too: warm, energetic and friendly.
+That's where the orange, the expressive type and the clean layout come from. It should be easy to recognise, but the visuals should never get in your way.
 Logo
 Colour palette
 Crave Orange #FF6B35
@@ -633,19 +633,19 @@ Subheadline
 Inter Regular
 Body
 From screens to an interactive experience
-With the key screens designed, I connected the experience through an interactive prototype.
-The prototype brings together the food seeker journey and food guide profile experience, demonstrating how users can discover guides, explore their profiles, connect through chat and access restaurant recommendations.
+Once the key screens were ready, I connected them into an interactive prototype.
+It covers the seeker's journey and the guide's profile. You can find a guide, read their profile, chat with them and see the places they recommend.
 Core product features
-01 Food Guide Discovery Explore people based on their food interests and recommendations.
-02 Guide Profiles Understand a guide’s preferences, achievements and credibility.
-03 Chat & Messaging Connect with food guides directly.
-04 Restaurant Recommendations Explore places shared by food guides.
-Prototype scope: The current deliverable is an interactive prototype with clickable flows. It demonstrates the intended product experience rather than a fully deployed application with live backend services.
+01 Food Guide Discovery Find people by what they love to eat and recommend.
+02 Guide Profiles See what a guide is into, what they've earned and why you can trust them.
+03 Chat & Messaging Talk to food guides directly.
+04 Restaurant Recommendations See the places guides have shared.
+Prototype scope: To be clear, this is a clickable prototype, not a finished app. It shows how Crave should feel to use, but there's no live backend behind it.
 Open it full screen ↗
-This is the live prototype. Tap around: it runs on sample data.
+This is the live prototype, so go ahead and tap around. It runs on sample data.
 05 Testing
 Test, feedback & iteration
-I ran a moderated testing round with 5 participants. They navigated the prototype, then answered a feedback form on clarity, usability, visual appeal and overall experience.
+I ran a moderated testing round with 5 people. They used the prototype first, then filled in a feedback form on clarity, usability, visual appeal and the overall experience.
 4.4 /5
 Ease of moving between screens
 4.2 /5
@@ -675,38 +675,38 @@ Design changes
 From feedback to 3 design changes
 Three changes I’m proposing, each one answering something a participant told me. The live prototype still shows the earlier version, and these haven’t been tested yet.
 01 Explain what a guide does
-“I was a bit lost as to whether the food guide will be sharing recommendations or it is like a foodie buddy.” The first screen explains both roles: ask a guide for tips, or eat together.
+“I was a bit lost as to whether the food guide will be sharing recommendations or it is like a foodie buddy.” The first screen explains both roles: ask a guide for tips, or go eat together.
 Before: a tagline only
 After: two clear roles
 02 Show less on the home screen
-“An option to reduce the amount of info I am being exposed to the moment I land the page.” Six guides become one best match, with the reason for the match shown.
+“An option to reduce the amount of info I am being exposed to the moment I land the page.” Instead of six guides, you see one best match and why it's a match.
 Before: six guides at once
 After: one best match
 03 Make trust and cost clearer
-“How will you verify that a person knows good spots… and are not sponsored by specific restaurants in the city.” Guides declare paid picks and Crave labels them. The first chat is free, because another participant worried that paying would put people off.
+“How will you verify that a person knows good spots… and are not sponsored by specific restaurants in the city.” Guides have to declare paid picks, and Crave labels them. The first chat is free, because another participant felt that paying would put people off.
 Before: pay to unlock chat
 After: trust note, free first chat
 06 Outcome
 Features & intended value
 Crave explores how human recommendations can make food discovery more personal.
 Food guide profiles
-Create a space for food enthusiasts to showcase their knowledge.
+Gives food lovers a place to show what they know.
 Achievement indicators
-Help communicate experience and credibility.
+Show experience and credibility at a glance.
 Direct messaging
-Introduces a more personal way to seek recommendations.
+Lets you ask a person, not a search bar.
 Restaurant recommendations
-Make it easier to explore suggestions shared by guides.
+Make it easy to look through what guides have shared.
 Saved places
-Give users a way to revisit interesting discoveries.
+Let you come back to the places that caught your eye.
 Outcome
 The project resulted in a defined two-sided product concept, an end-to-end mobile experience and an interactive prototype with clickable flows.
 What’s next?
 The next step would be validating the core proposition with food seekers and food guides, testing the prototype and identifying what it would take to make the experience work as a real product.
 What I’d want to validate next
-The prototype establishes the intended experience, but several assumptions still need to be tested.
-I’d focus on whether food seekers can identify a relevant guide, whether the profile communicates enough credibility to encourage a conversation, and whether the recommendation journey feels more useful than conventional restaurant discovery.
-I’d also explore how guides would participate, what makes a recommendation valuable and how trust and safety should work within the platform.
+The prototype shows how it should work, but I'm still assuming a few things, and I'd want to test them.
+Can people find the right guide for them? Does a profile say enough to make you want to start a chat? And is all of this actually more useful than the usual way of finding restaurants?
+I'd also want to look at how guides would join, what makes a recommendation worth it, and how trust and safety should work.
 Success targets I set
 Not measured yet
 80%
@@ -721,14 +721,14 @@ of users save or bookmark suggestions for future visits
 users explore “hire for company” within their first 3 sessions
 Reflection & takeaways
 Crave helped me explore how a familiar digital experience could be approached differently by looking beyond the interface and understanding the people involved.
-The most interesting part wasn’t simply designing a better way to browse restaurants. It was exploring how the knowledge people share with each other could become the foundation of a product.
+The most interesting part wasn't designing a better way to browse restaurants. It was realising that what people already tell each other could be the whole product.
 Takeaways
 01 Clarity beats cleverness
-In pricing, CTAs and onboarding, being clear with value and action built more trust than being witty or “cool”.
-02 Testing can reveal the unexpected
-Some users cared more about the foodie’s personality than the dish. That insight shaped how profile tags and bios were prioritised.
+In pricing, buttons and onboarding, being clear built more trust than being witty or “cool”.
+02 Testing will surprise you
+Some people cared more about the foodie's personality than the dish. That changed how I prioritised profile tags and bios.
 03 Constraints made it better
-Working within scope (e.g. skipping foodie registration in phase 1) helped streamline and polish what mattered most: the core user journey.
+I left some things out on purpose, like foodie registration in phase 1. That gave me room to polish what mattered most: the main user journey.
 Next project
 UX Refresh for HDFC Bank
 Making everyday banking clearer, quicker and easier to navigate.
@@ -743,9 +743,9 @@ Explore the prototype ↗ View on GitHub ↗
 01 Overview 02 Problem 03 What I heard 04 Users 05 User flow 06 Navigation problems 07 Existing to proposed 08 Improvements 09 Reflection 10 Takeaway
 01 Overview
 Overview
-Old app: This case study looks at HDFC Bank’s previous MobileBanking app. The bank has since replaced it with a redesigned one. See how my ideas compare
-HDFC Bank’s mobile app offers a wide range of banking services. But when everyday actions compete with multiple features, menus and shortcuts, finding what you need can become harder than it should be.
-I explored how the experience could be simplified, with a focus on everyday banking tasks, clearer navigation and a more accessible interface.
+Old app: This case study is about HDFC Bank’s old MobileBanking app. The bank has since replaced it with a redesigned one. See how my ideas compare
+HDFC Bank’s app could do a lot. But when everything is fighting for your attention, even a simple task makes you stop and think, “wait, where is it?”
+I wanted to see how much simpler it could feel, starting with everyday banking tasks, clearer navigation and a more accessible interface.
 Project type
 UX/UI Redesign · Concept Project
 My role
@@ -759,83 +759,83 @@ Unofficial concept. Not affiliated with HDFC Bank.
 App studied
 Old MobileBanking app, version 11.3.0
 The goal
-The goal wasn’t to remove the app’s functionality. It was to make the existing experience easier to understand and navigate.
-I focused on three everyday needs:
+I didn’t want to take features away. I wanted the ones already there to be easier to find and understand.
+So I focused on three everyday needs:
 01 Finding services
-Finding frequently used banking services without unnecessary navigation.
+Getting to the services you use most, without digging for them.
 02 Payments & transfers
-Making payments and transfers easier to complete.
+Making it easier to pay someone or move money.
 03 A clearer interface
-Creating a clearer interface for users with different levels of digital confidence.
+An interface that works for you, however confident you are with apps.
 The intended outcome
-A more organised, approachable banking experience that makes essential actions easier to find.
+A calmer, more organised banking app, where the important things are easy to find.
 02 Problem statement
 Problem statement
 The problem
-The existing interface presented a large number of banking features and actions across its screens. While this offered functionality, it also created a navigation challenge. Users could struggle to locate specific services, understand where to go next or distinguish frequently used actions from secondary features.
+The app had a lot of features and actions on its screens. Useful, but hard to navigate. It wasn’t always clear where a service was, where to go next, or which actions were the everyday ones.
 The opportunity
 The opportunity was to reduce the effort involved in everyday banking without compromising access to the app’s wider functionality.
 03 What I heard
 What I heard
-The feedback in my existing research highlighted three recurring concerns:
+The same three concerns kept coming up in the feedback:
 01 Too much competing information
-The number of features made the home screen feel overwhelming.
+There were so many features that the home screen felt overwhelming.
 02 Unclear navigation
-Users weren’t always sure where to find the action they needed.
+People weren’t always sure where to find what they needed.
 03 Difficulty locating specific services
-Important actions, including credit card payments, weren’t always easy to discover.
-These observations helped shift the focus from adding more features to improving the way existing ones were organised.
+Important things, like paying a credit card bill, weren’t always easy to spot.
+So the answer wasn’t more features. It was organising the ones already there.
 04 Understanding the users
 Understanding the users
-I used two personas to represent different banking behaviours and levels of digital confidence.
+I used two personas, with different banking habits and different levels of confidence with apps.
 The everyday digital banker
 Rahul Sharma
 Age 31
 Occupation Software Engineer
 Location Bengaluru
-Rahul is comfortable using digital services and frequently uses mobile banking for payments, transfers and account checks.
+Rahul is comfortable with apps and uses mobile banking a lot, for payments, transfers and account checks.
 His need
-Quick access to frequently used actions without having to navigate through multiple screens.
+The things he uses most, right there, without going through screen after screen.
 The cautious digital user
 Sunita Rao
 Age 56
 Occupation Homemaker
 Location Hyderabad
-Sunita uses mobile banking for essential transactions but prefers familiar, predictable experiences and clear instructions.
+Sunita uses mobile banking for the essentials. She likes things familiar and predictable, with clear instructions.
 Her need
-An interface that feels straightforward, provides clear feedback and helps her complete transactions confidently.
-Note: These personas represent the user profiles explored in this concept; they should not be presented as statistically representative customer segments.
+An interface that’s simple, tells her what’s happening and helps her feel sure about every transaction.
+Note: A small note: these personas are for this concept. They don’t statistically represent HDFC Bank’s customers.
 05 User flow
 User flow
-I mapped the key journeys to understand how users could move through the app and where navigation could be simplified.
-The flows covered four areas:
+I mapped the main journeys to see how people would move through the app, and where I could make that simpler.
+The flows cover four areas:
 01 Home
-Accessing account information and frequently used actions.
+Seeing your account and the actions you use most.
 02 Payments
-Finding payment options and completing transactions.
+Finding the right way to pay, and finishing the payment.
 03 Support
-Locating assistance when something goes wrong.
+Getting help when something goes wrong.
 04 Settings
-Finding and managing account preferences.
-The aim was to make the relationship between the home screen, navigation and individual services more predictable.
+Finding and changing your preferences.
+I wanted the home screen, the navigation and each service to connect in a way you can predict.
 User flow: from app launch to payments, support, settings and navigation
 06 Navigation problems
-Identifying the navigation problems
-Before proposing changes, I looked at the existing interface and grouped the issues into a few key areas.
+Finding the navigation problems
+Before changing anything, I went through the existing app and grouped what wasn’t working.
 01 Information overload
-Too many actions competing for attention made it difficult to identify the most relevant options.
+So many actions were asking for attention that it was hard to tell which ones mattered.
 02 Scattered navigation
-Frequently used services weren’t always easy to locate.
+The services people use often weren’t always easy to find.
 03 Unclear prioritisation
-Primary actions and secondary features needed a stronger visual hierarchy.
+Main actions and extra features looked too similar. They needed a clearer order.
 04 Accessibility and clarity
-The interface could do more to support readability, clear labels and users with different levels of digital confidence.
+The app could do more for readability, clear labels and people who are less confident with apps.
 07 From existing to proposed
 From existing to proposed
-Rather than rebuilding the app from scratch, I focused on improving the organisation of its existing functionality.
+I didn’t rebuild the app from scratch. I worked on organising what it already had.
 What we currently have
 Old app · v11.3.0
-The existing screens showed how banking services and actions were presented in the app I evaluated.
+These are screens from the version I looked at, showing how services and actions were laid out.
 What I think it should be
 The proposed redesign explores a more structured home screen, clearer service categories and more direct access to essential banking actions.
 Home
@@ -853,43 +853,43 @@ Reading and tapping Readability and labels could do more Large Text and High Con
 08 Key design improvements
 Key design improvements
 01 A more focused home screen
-Prioritised essential banking information and frequently used actions to make the starting point easier to navigate.
+The information and actions you need most come first, so it’s easier to know where to start.
 02 Clearer service organisation
-Grouped related services into more understandable categories, reducing the need to search across unrelated sections.
+Related services sit together in categories that make sense, so you don’t have to search all over the app.
 03 More accessible navigation
-Improved the visual hierarchy, labels and action visibility to make the experience easier to follow.
+Clearer labels, a clearer visual order and actions you can actually see.
 04 More predictable payment journeys
-Made payment-related actions easier to discover and organised the steps around completing the task.
+Payments are easier to find, and the steps follow the task you’re trying to finish.
 05 Simplified account access
-Improved the presentation of account information and supporting actions so users could understand where to go next.
+Account details and their actions are laid out so you know where to go next.
 Proposed home screen
 Proposed payment journey
 09 Reflection
 Reflection
-This project reminded me that a feature-rich product isn’t automatically an easy-to-use product.
-The challenge wasn’t a lack of functionality. It was helping users make sense of everything that was already there.
-Working through the feedback, personas and navigation flows helped me look beyond individual screens and consider how the entire experience connects.
-I also became more conscious of the difference between designing an interface that looks simple and designing one that actually makes everyday tasks feel simpler.
+Having a lot of features doesn’t make a product easy to use.
+The app could already do plenty. The hard part was helping people make sense of it all.
+Working through the feedback, personas and flows made me look beyond single screens, at how the whole experience connects.
+It also made me notice the difference between a screen that looks simple and one that makes your task feel simple. For me, good design is what goes unnoticed.
 10 Takeaway
 Takeaway
-The biggest lesson was that good banking UX isn’t about putting every feature on the home screen. It’s about helping people find the right feature at the right moment, with as little friction as possible.
+My biggest lesson: good banking UX isn’t about putting every feature on the home screen. It’s about helping people find the right one when they need it, without making them think too much.
 Less searching. Clearer choices. More confident banking.
 Explore the prototype ↗
 Next project
 Pinterest Randomiser
-A working web app that connects to Pinterest, lets you pick a board, and shows one random pin from it. Built to cut the scrolling and make starting easier.
+I save way too many pins and act on very few. So I built a web app that picks one random pin from your board, so you can stop scrolling and start making.
 Product design AI-assisted build
 View case study →
 
 === Case study: Pinterest Randomiser (https://pragativishwakarma.com/work/pinterest-randomiser/) ===
 ← All work
 Pinterest Randomiser
-A working web app that connects to Pinterest, lets you pick a board, and shows one random pin from it. Built to cut the scrolling and make starting easier.
+I save way too many pins and act on very few. So I built a web app that picks one random pin from your board, so you can stop scrolling and start making.
 Try the live app ↗
 01 Overview 02 The problem 03 Product experience 04 Under the hood 05 Challenges & learnings 06 The working product 07 What’s next
 01 Overview
 Meet Pinterest Randomiser
-A web app that connects to your Pinterest account, lets you pick a board, and shows you one random pin from it.
+Connect your Pinterest account, pick a board, and the app gives you one random pin from it. That's it.
 My role
 Product design AI-assisted build
 Project type
@@ -900,7 +900,7 @@ Status
 Live Access is limited by Pinterest API trial mode.
 02 The problem
 Too many pins. Too little doing.
-I save a lot of inspiration on Pinterest, and I rarely act on it. Scrolling my boards felt productive, but picking one thing to actually try took a long time.
+I save a lot of inspiration on Pinterest, and I rarely act on it. Scrolling through my boards felt productive, but picking one thing to actually try took me forever.
 Hypothesis If the app picks for me, I'm more likely to start something.
 This is a hypothesis. I haven't measured whether it changes behaviour.
 03 Product experience
@@ -918,29 +918,29 @@ Key screens
 3. Get a random pin
 Key design decisions
 01 One job per screen
-Login, choose a board, see a pin.
+Log in, choose a board, see a pin. Nothing else to think about.
 02 Pinterest-style board cards
-2x2 thumbnails and a lock icon for private boards.
+They look like the ones on Pinterest: 2x2 thumbnails, and a lock icon for private boards.
 03 Tap again to deselect
 The Generate button only appears when a board is selected.
 04 Sticky actions
-The board grid scrolls, but Generate and Log out stay fixed.
+The boards scroll, but Generate and Log out stay where they are.
 05 Uncropped pins
-Each pin shows at its original ratio.
+Every pin keeps its original shape. No cropping.
 06 Easy re-rolls
-"Generate again" and a fixed back button.
+Didn't like the pin? "Generate again" is right there, and so is the back button.
 04 Under the hood
-Building the experience
+How it works behind the scenes
 Authentication
-Pinterest OAuth 2.0. The server exchanges the code for a token and stores it in a cookie.
+You log in through Pinterest (OAuth 2.0). The server swaps the code for a token and keeps it in a cookie.
 Boards
-API routes fetch the user's boards and a preview of each board's images.
+API routes get your boards, plus a small preview of the images in each one.
 Random pin
-An API route fetches a board's pins and returns one at random.
+Another API route gets the pins from your board and returns one at random.
 Frontend
-Next.js 14, TypeScript and Tailwind. The home page switches between three views: login, board selection and random pin.
+Built with Next.js 14, TypeScript and Tailwind. The home page switches between three views: login, board selection and random pin.
 Deployment
-GitHub to Vercel, with environment variables for the Pinterest credentials.
+It goes from GitHub to Vercel, and the Pinterest credentials stay in environment variables.
 Architecture
 Browser Login, board selection and random pin views
 Next.js API routes Auth, boards, random pin
@@ -949,54 +949,54 @@ Pinterest API OAuth 2.0, boards and pins
 What I had to figure out
 OAuth redirects in production
 Issue
-After deploying, login kept sending me back to localhost.
+Once it was deployed, login kept sending me back to localhost.
 What I did
-Added the production callback URL in the Pinterest app settings and updated the redirect environment variable on Vercel.
+I added the live callback URL in the Pinterest app settings, and updated the redirect variable on Vercel.
 Handling "not logged in" cleanly
 Issue
-The auth check returned a 401 error for logged-out users and broke the page.
+If you weren't logged in, the auth check returned a 401 error and the whole page broke.
 What I did
-Handled the 401 so the login screen shows instead.
+I handled the 401, so now you just see the login screen.
 Boards with few pins
 Issue
-Boards with 1–3 pins showed empty placeholder boxes.
+Boards with only 1–3 pins showed empty boxes.
 What I did
-Changed the thumbnail layout based on how many images a board has.
+The thumbnail layout now changes with how many images a board has.
 Missing images
 Issue
-Some board thumbnails and the profile photo didn't load.
+Some board thumbnails and the profile photo just wouldn't load.
 What I did
-Fixed the image data coming from the API routes and added fallbacks.
+I fixed the image data coming from the API routes and added fallbacks.
 Directing an AI build
 Issue
-Vague prompts gave wrong results, and changes sometimes didn't show up.
+When my prompts were vague, the results were wrong. And sometimes the changes didn't show up at all.
 What I did
-Wrote specific prompts with mockups attached, then checked every screen against the design.
+I got very, very specific. I attached mockups to my prompts, then checked every screen against the design.
 06 The working product
 See it in action
 Try the live app ↗
-Access note: The app uses Pinterest's trial API access. Login may not work for every account.
+Access note: A small heads-up: the app is on Pinterest's trial API access, so login may not work for every account.
 07 What’s next
 Future iterations
-None of these are built yet.
-Inspiration roulette: show 3 options to pick from instead of 1. Exploring
+I haven't built any of these yet.
+Inspiration roulette: get 3 options to pick from instead of 1. Exploring
 Pin reactions: mark a pin as "want to recreate", "saved for later" or "not the mood today". Exploring
-Creative streaks: track how often you actually recreate something, instead of endlessly collecting inspiration. Exploring
+Creative streaks: see how often you actually make something, instead of just saving more pins. Exploring
 Next project
 AI agent + portfolio rebuild
-How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
+I redesigned and rebuilt this portfolio with AI as my developer, and ended up with an AI version of me that chats, shows you around and talks.
 Product design AI-assisted build
 View case study →
 
 === Case study: Rebuilding my portfolio with AI (https://pragativishwakarma.com/work/portfolio-rebuild/) ===
 ← All work
 Rebuilding my portfolio with AI
-I redesigned this site, directed AI to build it, and ended up shipping something I couldn't before: an AI version of me that shows visitors around.
+I redesigned this site, directed AI to build it, and ended up with something I couldn't have made before: an AI version of me that shows you around.
 01 Overview 02 Before 03 Goals 04 Working with AI 05 Decisions 06 The AI agent 07 What broke 08 Outcome
 01 Overview
 From a portfolio I couldn't touch to one I keep shaping
-This is the site you're on right now. I designed it, made every product call, and worked with AI to write the code.
-Along the way it grew from a portfolio into a small product: case studies, a Curiosity Journal, and an AI version of me that can chat, take you to the right page and even talk out loud.
+This is the site you're on right now. I designed it and made every product call, and AI wrote the code.
+Somewhere along the way, it stopped being just a portfolio. Now it has case studies, a Curiosity Journal, and an AI version of me that can chat, take you to the right page and even talk out loud.
 Project type
 Personal product · Website + AI agent
 My role
@@ -1012,13 +1012,13 @@ Old work section: glowing cards, placeholder text
 Old contact section: 3D avatar and stickers
 Why I rebuilt it
 01 The flow wasn't smooth
-Moving between work, my story and contact didn't feel natural.
+Going from my work to my story to contact didn't feel natural.
 02 The execution felt dated
-Heavy effects and glow made it feel older than my current work.
+All the effects and glow made it look older than the work I do now.
 03 Dark-only was limiting
-One dark theme set the mood for everything and made long reading tiring.
+One dark theme set the mood for everything, and reading anything long was tiring.
 04 It didn't grow with me
-It showed screens, not how I think, research or build. There was less to show for what I can actually do.
+It showed my screens, but not how I think, research or build.
 03 The goal
 Same personality, more room to grow
 01 I own it
@@ -1026,7 +1026,7 @@ I can change anything myself, any time, without waiting on anyone.
 02 Calm to read
 Less glow, more space and a light theme that's easy on the eyes, mine included.
 03 Work first
-Real case studies with research, decisions and outcomes, not just thumbnails.
+Real case studies with the research, the decisions and what came out of them. Not just pretty thumbnails.
 04 Show how I think
 A Curiosity Journal, my timeline, my toolkit, and Duke, the real boss.
 Then
@@ -1035,7 +1035,7 @@ Now
 New home page
 04 How I worked
 Me as the designer, AI as the developer
-I designed the new site in Framer in 3 days. Then I rebuilt it with Claude Code, an AI coding tool, by describing what I wanted, reviewing every result and pushing back when it wasn't right.
+I designed the new site in Framer in 3 days. Then I rebuilt it with Claude Code, an AI coding tool. I'd describe what I wanted, check every result and push back when it wasn't right.
 Me AI
 Owns Design, direction and content Writing the code
 Decides What's good enough to ship Suggests options
@@ -1054,7 +1054,7 @@ Passwords and keys never go into the chat or the code.
 The calls that shaped it
 Light and calm over dark and glowing
 Problem
-The old dark glassmorphism looked striking but was tiring to read for long.
+The old dark, glassy look was striking, but tiring to read for long.
 What I chose
 A cream grid background, one pink accent and quieter type. When a line on my About card "hurt my eyes", it became a simple row of words with dots.
 Fixing a scroll-past problem
@@ -1066,7 +1066,7 @@ Content separate from design
 Problem
 Editing the old site meant touching layout code.
 What I chose
-Every case study and journal entry is a simple text file. One command rebuilds the whole site, and my résumé PDF regenerates on one A4 page.
+Every case study and journal entry is now a simple text file. One command rebuilds the whole site, and my résumé PDF updates itself on one A4 page.
 Honest about what's ready
 Problem
 Placeholder projects make a portfolio feel unfinished.
@@ -1074,7 +1074,7 @@ What I chose
 Clear LIVE and SOON labels, so visitors know what's ready to read.
 06 The AI agent
 From chatbot to guide
-The most "product" part of this project. I wanted visitors to be able to just ask me things, even when I'm not around.
+The most fun part of the whole thing. I usually ask an AI extension in my browser about the sites I visit. Then I thought, wait, what if someone on my portfolio doesn't have one? I still wanted them to be able to just ask, and to hear it the way I'd say it.
 Version 1: a chatbot
 What it was
 A chat bubble that answered questions from my portfolio.
@@ -1096,7 +1096,7 @@ Guardrails I set
 It says it's AI
 "The AI version · might get things wrong" is always visible, and it's honest if asked.
 Only what's true
-It answers from my portfolio only. Anything else, like salary or availability, goes to my email.
+It only answers from what I've given it. Things like salary or notice period go to my email.
 A budget cap
 A $5 monthly limit. A chat costs less than a cent, and the spoken voice is free.
 Key stays secret
@@ -1110,19 +1110,19 @@ Lesson
 An AI is only as true as what you give it. Now it only knows what's actually on my site.
 Blurry words on iPhone
 What happened
-The word-by-word fade looked great on desktop but left words stuck blurred in Safari.
+The word-by-word fade looked great on my laptop, but some words stayed blurry in Safari on the phone.
 Lesson
 Test on the real device, not just a resized browser.
 A voice you couldn't hear
 What happened
 Spoken replies stayed silent until you pressed the volume button. With the mic on, phones treat sound like a phone call.
 Lesson
-Voice design is also sound design. Where the sound plays matters as much as what it says.
+Designing a voice is also designing sound. Where it plays matters as much as what it says.
 "Pragati is…"
 What happened
 It kept talking about me in the third person instead of saying "I".
 Lesson
-Tone needs examples, not adjectives. Showing it how I talk worked better than describing it.
+Tone needs examples, not adjectives. Showing it how I talk worked much better than describing it.
 08 Outcome
 What I ended up shipping
 A site I own
@@ -1135,18 +1135,18 @@ Built in about a week
 3 days of design, 4 days of building and testing.
 The AI agent on a phone
 Reflection & takeaways
-When AI writes the code, the design work doesn't shrink. It moves to deciding, describing and saying no.
-The hardest part wasn't building. It was knowing what "right" looks like and explaining it clearly enough to get there. Every "this is not me" moment made the site more mine.
+AI took care of the code. I took care of the feelings: the empathy, the experience and the visual balance.
+The design work didn't get smaller. It moved to deciding, explaining and saying no. The hardest part was knowing what “right” looks like and explaining it clearly enough to get there. Every “this is not me” made the site more mine.
 Takeaways
 01 Taste is the job
-AI gets you options fast. Choosing the right one is still the design work.
+AI gives you options fast. Picking the right one is still the design work.
 02 Real devices, real people
 Most of my best fixes came from a real phone or a real user scrolling past something.
 03 Small product, real decisions
-Even a portfolio chatbot needed honesty, guardrails and a budget.
+Even a portfolio chatbot needed honesty, limits and a budget.
 Next project
 Crave (food concierge app)
-A food discovery app that connects people with foodies who know the good spots. Less endless scrolling through restaurant listings, more personal recommendations worth trying.
+A food discovery app that connects you with foodies who actually know the good spots. Less scrolling through listings, more asking someone who's been there.
 Product design UX research
 View case study →
 
@@ -1485,7 +1485,7 @@ And now I can’t look at a burger without thinking about information hierarchy.
 ~ Thanks, Sheldon.
 
 === Curiosity Journal page: what's on it (https://pragativishwakarma.com/journal) ===
-Enter the rabbit hole. Notes, experiments and things I got curious about. The folders on the page:
+Enter the rabbit hole. Notes, experiments and questions I couldn't let go of. The folders on the page:
 - Purpose of airplane wings: "I Had Three Hours and an Aircraft Wing to Stare At." (open to read)
 - Colour Language: "What If We Could Write in Colours?" (open to read)
 - Ageing & Design: "Why Are Senior Citizens Suddenly in Every Design Brief?" (open to read)
@@ -1529,7 +1529,7 @@ Enter the rabbit hole. Notes, experiments and things I got curious about. The fo
     - https://pragativishwakarma.com/work/crave/#overview : Meet Crave
     - https://pragativishwakarma.com/work/crave/#background : Project background & goal
     - https://pragativishwakarma.com/work/crave/#research : Understanding food discovery
-    - https://pragativishwakarma.com/work/crave/#users : Two audiences. Two sets of needs. One shared interest in great food.
+    - https://pragativishwakarma.com/work/crave/#users : Two kinds of people. One shared love for great food.
     - https://pragativishwakarma.com/work/crave/#needs : Pain points & primary needs
     - https://pragativishwakarma.com/work/crave/#pov : From user needs to design opportunities
     - https://pragativishwakarma.com/work/crave/#definition : A platform built around people, not just places
@@ -1547,7 +1547,7 @@ Enter the rabbit hole. Notes, experiments and things I got curious about. The fo
     - https://pragativishwakarma.com/work/hdfc-ux-refresh/#heard : What I heard
     - https://pragativishwakarma.com/work/hdfc-ux-refresh/#users : Understanding the users
     - https://pragativishwakarma.com/work/hdfc-ux-refresh/#flow : User flow
-    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#navigation : Identifying the navigation problems
+    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#navigation : Finding the navigation problems
     - https://pragativishwakarma.com/work/hdfc-ux-refresh/#proposed : From existing to proposed
     - https://pragativishwakarma.com/work/hdfc-ux-refresh/#new-app : How it compares with the new app
     - https://pragativishwakarma.com/work/hdfc-ux-refresh/#improvements : Key design improvements
@@ -1557,7 +1557,7 @@ Enter the rabbit hole. Notes, experiments and things I got curious about. The fo
     - https://pragativishwakarma.com/work/pinterest-randomiser/#overview : Meet Pinterest Randomiser
     - https://pragativishwakarma.com/work/pinterest-randomiser/#problem : Too many pins. Too little doing.
     - https://pragativishwakarma.com/work/pinterest-randomiser/#product-experience : From board to random pick
-    - https://pragativishwakarma.com/work/pinterest-randomiser/#under-the-hood : Building the experience
+    - https://pragativishwakarma.com/work/pinterest-randomiser/#under-the-hood : How it works behind the scenes
     - https://pragativishwakarma.com/work/pinterest-randomiser/#challenges : What I had to figure out
     - https://pragativishwakarma.com/work/pinterest-randomiser/#working-product : See it in action
     - https://pragativishwakarma.com/work/pinterest-randomiser/#whats-next : Future iterations
