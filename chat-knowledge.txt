@@ -9,9 +9,9 @@ PRAGATI'S
 PROJECT STORE
 ------------------------
 1x Pinterest Randomiser LIVE
+1x AI agent + portfolio LIVE
 1x Crave LIVE
 1x HDFC UX refresh LIVE
-1x AI agent + portfolio LIVE
 1x Stash SOON
 1x Parcel SOON
 ------------------------
@@ -46,19 +46,19 @@ Product build (Web App)
 My role:
 Product design AI-assisted build
 View this project
-Crave (food concierge app)
-A food discovery app that connects people with foodies who know the good spots. Less endless scrolling through restaurant listings, more personal recommendations worth trying.
-Project type:
-Product concept (Mobile App)
-My role:
-Product design UX research
-View this project
 AI agent + portfolio rebuild
 How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
 Project type:
 Personal product (Website + AI agent)
 My role:
 Product design AI-assisted build
+View this project
+Crave (food concierge app)
+A food discovery app that connects people with foodies who know the good spots. Less endless scrolling through restaurant listings, more personal recommendations worth trying.
+Project type:
+Product concept (Mobile App)
+My role:
+Product design UX research
 View this project
 Stash
 A craft companion that turns your existing supplies into your next creative project. Know what you have, discover what you can make, and spend less time buying more materials.
@@ -339,21 +339,21 @@ Product design, AI-assisted build
 Live
 →
 02
+AI agent + portfolio rebuild How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
+Personal product (Website + AI agent)
+Product design, AI-assisted build
+Live
+→
+03
 Crave (food concierge app) A food discovery app that connects people with foodies who know the good spots. Less endless scrolling through restaurant listings, more personal recommendations worth trying.
 Product concept (Mobile App)
 Product design, UX research
 Live
 →
-03
+04
 UX Refresh for HDFC Bank Making everyday banking clearer, quicker and easier to navigate. 20 June 2025
 UX/UI Redesign · Concept Project
 UX Research, Interaction Design, UI Design
-Live
-→
-04
-AI agent + portfolio rebuild How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
-Personal product (Website + AI agent)
-Product design, AI-assisted build
 Live
 →
 05
@@ -876,8 +876,8 @@ The biggest lesson was that good banking UX isn’t about putting every feature 
 Less searching. Clearer choices. More confident banking.
 Explore the prototype ↗
 Next project
-AI agent + portfolio rebuild
-How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
+Pinterest Randomiser
+A working web app that connects to Pinterest, lets you pick a board, and shows one random pin from it. Built to cut the scrolling and make starting easier.
 Product design AI-assisted build
 View case study →
 
@@ -983,9 +983,9 @@ Inspiration roulette: show 3 options to pick from instead of 1. Exploring
 Pin reactions: mark a pin as "want to recreate", "saved for later" or "not the mood today". Exploring
 Creative streaks: track how often you actually recreate something, instead of endlessly collecting inspiration. Exploring
 Next project
-Crave (food concierge app)
-A food discovery app that connects people with foodies who know the good spots. Less endless scrolling through restaurant listings, more personal recommendations worth trying.
-Product design UX research
+AI agent + portfolio rebuild
+How I redesigned and rebuilt this portfolio with AI as my developer, and ended up shipping an AI version of me that chats, guides and talks to visitors.
+Product design AI-assisted build
 View case study →
 
 === Case study: Rebuilding my portfolio with AI (https://pragativishwakarma.com/work/portfolio-rebuild/) ===
@@ -1145,9 +1145,9 @@ Most of my best fixes came from a real phone or a real user scrolling past somet
 03 Small product, real decisions
 Even a portfolio chatbot needed honesty, guardrails and a budget.
 Next project
-Pinterest Randomiser
-A working web app that connects to Pinterest, lets you pick a board, and shows one random pin from it. Built to cut the scrolling and make starting easier.
-Product design AI-assisted build
+Crave (food concierge app)
+A food discovery app that connects people with foodies who know the good spots. Less endless scrolling through restaurant listings, more personal recommendations worth trying.
+Product design UX research
 View case study →
 
 === Curiosity Journal: I Had Three Hours and an Aircraft Wing to Stare At. (https://pragativishwakarma.com/journal) ===
