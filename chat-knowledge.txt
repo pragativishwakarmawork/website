@@ -1150,60 +1150,60 @@ A food discovery app that connects you with foodies who actually know the good s
 Product design UX research
 View case study →
 
-=== Curiosity Journal: I Had Three Hours and an Aircraft Wing to Stare At. (https://pragativishwakarma.com/journal) ===
+=== Curiosity Journal: I Had Three Hours and an Airplane Wing to Stare At. (https://pragativishwakarma.com/journal) ===
 Curiosity Journal / Aviation
 
-A window seat, an endless ocean of clouds, and a wing full of details I’d never really noticed before.
+A window seat, way too many clouds, and a wing full of tiny details I’d never really noticed before.
 
-So… what are all those bits?
+Okay, so what are all those bits?
 
-I was on a three-hour flight with very little to do. Outside was an endless ocean of clouds. Pretty, but after a while I started paying more attention to the aircraft wing beside me.
+I was on a three-hour flight with very little to do. Outside, it was just clouds. Very pretty clouds, but you can only look at clouds for so long, right? So I started looking at the wing instead.
 
-The more I looked, the more I noticed: little panels, rows of dots, lines, hinges and sections that looked as if they could move on their own. I started wondering what each of them was for. Why were there so many separate pieces? What moved during take-off and landing? And were all those tiny dots screws?
+And the more I looked, the more I noticed. Little panels, rows of dots, lines, hinges, sections that looked like they could move on their own. And then the questions started. Why are there so many pieces? What moves during take-off and landing? Wait, are all those tiny dots screws?
 
-I went looking for answers and found out that the wing is doing a lot more than simply sitting there looking pretty while the plane flies.
+So I went looking for answers. Turns out the wing is doing a lot more than sitting there looking pretty while the plane flies.
 
 The parts that actually move
 
-Some of the details I could see were probably parts of the wing’s control surfaces. These change the wing’s shape or affect the airflow around it, depending on what the aircraft needs.
+Some of what I was looking at was probably the wing’s control surfaces. Basically, these are the parts that change the wing’s shape or the air flowing around it, depending on what the plane needs.
 
-- Slats — Sections along the front edge of the wing. They extend during take-off and landing to help the wing generate lift at lower speeds.
-- Flaps — Sections along the back edge. They extend and move down to increase lift and drag, which helps the aircraft take off and land.
-- Spoilers — Panels on the upper surface that lift up. They reduce lift and add drag; after landing, they help the aircraft settle onto its wheels.
-- Ailerons — Movable sections near the outer rear edges. They help the aircraft roll and bank when turning.
-- Winglets — The angled tips found on many aircraft. They help reduce drag caused by swirling air near the wingtips.
+- Slats — These are along the front edge. They come out during take-off and landing, and help the wing make lift at lower speeds.
+- Flaps — These are along the back edge. They slide out and down to add lift and drag, which helps the plane take off and land.
+- Spoilers — Panels on top of the wing that pop up. They cut the lift and add drag. After landing, they help the plane settle onto its wheels.
+- Ailerons — The moving bits near the outer back edges. They help the plane roll and bank when it’s turning.
+- Winglets — The angled tips you see on a lot of planes. They help reduce the drag that comes from air swirling near the wingtips.
 
-The interesting bit is that these parts don’t all move together or do the same job. The aircraft uses different combinations depending on the phase of flight.
+What I found interesting is that they don’t all move together, or do the same job. The plane uses different combinations depending on which part of the flight it’s in.
 
-And what about all those tiny dots and lines?
+But what about all those tiny dots and lines?
 
-A lot of the small circular marks on a wing are fasteners, including rivets. They help hold the outer skin and structural parts together. The lines can be joins between panels, and some panels are designed to be removed so maintenance crews can inspect or service what’s underneath.
+So, a lot of those small round marks are fasteners, and that includes rivets. They help hold the outer skin and the structure together. The lines can be where two panels meet. And some panels are made to come off, so the maintenance crew can check or fix what’s underneath.
 
-There are also hinges and mechanical linkages where movable sections connect to the wing. One caveat: from a passenger window, it isn’t possible to identify every mark with certainty. Not every dot is a screw, and not every outline is an access panel. The exact details vary by aircraft.
+There are also hinges and linkages where the moving parts connect to the wing. But honestly, you can’t tell what every single mark is from a passenger window. Not every dot is a screw, and not every outline is a panel that opens. It also changes from plane to plane.
 
-There’s a whole framework underneath
+And there’s a whole skeleton underneath
 
-The smooth surface you see from your seat is only the outside. Inside, the wing has a structural framework that helps it keep its shape and handle the forces acting on it during flight.
+The smooth part you see from your seat is only the outside. Inside, there’s a whole structure helping the wing keep its shape and handle all the forces on it during the flight.
 
-- Spars — The main structural beams running along the wing.
-- Ribs — Frames that help give the wing its shape.
-- Stringers — Long supports that strengthen the wing skin.
-- Wing skin — The outer surface, which also contributes to the wing’s strength.
-- Fuel tanks — Many commercial aircraft store fuel inside their wings.
+- Spars — The main beams, running along the length of the wing.
+- Ribs — The frames that help give the wing its shape.
+- Stringers — Long supports that make the wing skin stronger.
+- Wing skin — The outside surface. It adds to the wing’s strength too.
+- Fuel tanks — Yes, a lot of commercial planes keep their fuel inside the wings.
 
 Okay, but how does the wing keep the plane up?
 
-The short version: as the aircraft moves forward, air flows around the wing’s specially shaped cross-section, called an airfoil. The wing produces an aerodynamic force; its upward component is lift. The amount of lift depends on factors such as airspeed, wing shape and angle of attack.
+The short version: the plane moves forward, and air flows around the wing. The wing has a special shape when you cut across it, called an airfoil. The air pushes on the wing, and the upward part of that push is lift. How much lift you get depends on things like speed, the wing’s shape and the angle it meets the air at.
 
-So the wing isn’t just a solid surface cutting through the clouds. Its shape, structure and movable parts are all working together.
+So it’s not just one solid thing cutting through the clouds. The shape, the structure, the moving parts, they’re all working together.
 
 What I’m taking away
 
-I boarded that flight with three hours to kill and ended up inspecting an aircraft wing like it had personally challenged me to figure it out.
+I got on that flight with three hours to kill, and ended up inspecting a wing like it had personally challenged me.
 
-What looked like a collection of random panels and tiny details turned out to be a carefully engineered system. Each part has a job, and the small details make more sense when you understand how the whole thing works together.
+What looked like random panels and dots is actually very, very carefully designed. Every part has a job, and once you know how the whole thing works, the tiny details start making sense.
 
-I have a feeling my next window seat is going to be a lot less relaxing.
+So yeah, I don’t think my next window seat is going to be very relaxing.
 
 Sources & further reading
 
@@ -1213,83 +1213,83 @@ Sources & further reading
 === Curiosity Journal: What If We Could Write in Colours? (https://pragativishwakarma.com/journal) ===
 Curiosity Journal / Colour & Communication
 
-Found on Pinterest. Now I want to send everyone secret messages.
+I found this on Pinterest, and now I want to send everyone secret messages.
 
-It looked like a page from a book, but I couldn’t read a thing.
+It looked like a page from a book, but I couldn’t read any of it.
 
-I was scrolling through Pinterest when I came across this image filled with tiny, colourful rectangles. At first, I thought it was some kind of experimental typography or a very elaborate colour chart.
+I was scrolling through Pinterest, as usual, and I saw this image full of tiny, colourful rectangles. I thought it was some kind of experimental typography. Or maybe a very, very detailed colour chart.
 
-Then I discovered that the colours actually represented letters.
+And then I found out the colours were actually letters.
 
 " Wait. What?
 
-Someone had taken the alphabet and given every letter its own colour. So instead of writing a sentence with A, B, C and D, you could turn the entire thing into a sequence of coloured blocks.
+Someone took the alphabet and gave every letter its own colour. So instead of writing a sentence with A, B, C and D, you can turn the whole thing into a row of coloured blocks.
 
-And apparently, you could do this with an entire paragraph, a poem, or even a book.
+And apparently, you can do this with a whole paragraph. Or a poem. Or even a book!
 
-I was immediately sold.
+Oh my god, I was sold.
 
-[key | My colour alphabet: one colour for every letter, A to Z. The 26-colour alphabet in the reference is one particular colour-coding system, not a universal alphabet. This key is my own, and it’s the one used for every message in this entry.]
+[key | My colour alphabet: one colour for every letter, A to Z. The alphabet I found is just one way of doing it, there isn’t one official version. This key is my own, and every message in this entry uses it.]
 
-So how does this colourful alphabet work?
+Okay, but how does it work?
 
-The idea is surprisingly simple: assign a distinct colour to each letter of the alphabet.
+It’s actually very simple. Every letter gets its own colour. That’s it.
 
-One of the examples I came across goes a step further. It uses colour frequency and letter frequency to decide which colours should be assigned to which letters.
+One of the examples I found goes a step further. It looks at how often a colour shows up and how often a letter shows up, and uses that to decide who gets what.
 
-The more frequently used letters get more visually prominent colours, while the remaining letters get their own distinct shades.
+So the letters we use the most get the colours that stand out the most, and the rest get their own shades.
 
-Some versions also play with the size or length of the coloured blocks.
+Some versions also play with how big or long the blocks are.
 
-Think about the sentence:
+Let’s say you take this sentence:
 
 " The quick brown fox jumps over the lazy dog.
 
-Instead of seeing those words, you’d see a long sequence of coloured blocks. Every letter has been translated into its corresponding colour.
+You wouldn’t see the words anymore. You’d just see a long row of coloured blocks, one for every letter.
 
 It’s still the same sentence. It just looks like a tiny piece of abstract art now.
 
 [encode: The quick brown fox jumps over the lazy dog. | Same sentence, two alphabets. Each gap is a space between words.]
 
-Okay, but imagine sending this to a friend.
+Now imagine sending this to a friend.
 
-This is where I think the idea gets really fun.
+This is where it gets really fun for me.
 
-Imagine creating a little colour-coded message for your best friend. You frame it, give it to them, and it looks like a cute abstract artwork hanging on their wall.
+Imagine you make a little colour-coded message for your best friend. You frame it, you give it to them, and everyone thinks it’s just a cute abstract artwork on their wall.
 
-Except it says something only the two of you know.
+But it actually says something only the two of you know.
 
-Or imagine exchanging colour-coded birthday wishes, writing tiny notes for your partner, or making a poster with a favourite quote hidden in plain sight.
+Or you could do birthday wishes. Or tiny notes for your partner. Or a poster with your favourite quote hidden in it, and nobody knows.
 
-You could even have a shared colour alphabet with your friends. A little secret language that looks like art to everyone else.
+You and your friends could even have your own colour alphabet. Like a secret language that just looks like art to everyone else.
 
-Honestly, I’d much rather receive a framed secret message than another generic birthday card.
+Honestly, I’d take a framed secret message over another generic birthday card any day.
 
-A little design experiment? Absolutely.
+Should I try this? Absolutely.
 
-I want to try making my own version of this.
+I want to make my own version of this.
 
 Here’s what I’d do:
 
-1. Pick a sentence. Maybe something silly, a favourite quote, or an inside joke.
-2. Assign a colour to every letter. Make a little alphabet key.
-3. Translate the sentence into coloured blocks.
-4. Experiment with the size, spacing and arrangement of the blocks.
-5. Print it, frame it, or turn it into a little postcard.
+1. Pick a sentence. Something silly, a favourite quote, or an inside joke.
+2. Give every letter a colour and make a little key.
+3. Turn the sentence into coloured blocks.
+4. Play around with the size, the spacing and how the blocks are arranged.
+5. Print it, frame it, or make it a little postcard.
 
-And here’s the fun part: give the artwork to someone without telling them what it says. See if they can figure it out.
+And the fun part: give it to someone and don’t tell them what it says. Let them figure it out.
 
 My first secret message:
 
-[secret: You make ordinary days better. | Try decoding it with the key before you peek.]
+[secret: You make ordinary days better. | Try reading it with the key first. No peeking!]
 
-One last thing I found interesting...
+One last thing, because this got me thinking.
 
-The idea of using colour to represent language isn’t limited to one artwork. The examples I came across include a colour alphabet and an artist’s handmade book inspired by Ludwig Wittgenstein’s Remarks on Colour.
+It’s not just one artwork that does this. I found a colour alphabet, and also an artist’s handmade book inspired by Ludwig Wittgenstein’s Remarks on Colour.
 
-It made me think about how many different ways there are to communicate something. We usually think of colour as something that supports words, but what if colour could become the words?
+And it made me think about how many ways there are to say something. We usually use colour to support the words, right? But what if the colour is the words?
 
-Anyway, I started with a Pinterest scroll and now I want to send my friends coded postcards. I think that’s a pretty good outcome.
+Anyway, I opened Pinterest to scroll and now I want to send my friends coded postcards. I think that’s a pretty good deal.
 
 Further reading
 
@@ -1300,185 +1300,185 @@ Further reading
 === Curiosity Journal: Why Are Senior Citizens Suddenly in Every Design Brief? (https://pragativishwakarma.com/journal) ===
 Curiosity Journal / Ageing & Design
 
-I kept seeing them in personas. I started wondering how much we were actually designing for them.
+I kept seeing them in personas. And I started wondering, how much are we actually designing for them?
 
 It started with an entrance exam question.
 
-I remember coming across a question in an NID entrance exam that involved designing a bathroom layout for senior citizens. It was one of those questions that makes you stop and think beyond the obvious layout, dimensions and aesthetics.
+I remember this one question from an NID entrance exam. You had to design a bathroom layout for senior citizens. And it’s one of those questions that makes you stop, because it’s not really about the layout or the dimensions or how nice it looks.
 
-How does someone with limited mobility use this space? Is the layout comfortable? Can they move around without assistance? Are the little things we usually overlook actually the most important things here?
+Like, how does someone who can’t move around easily use this space? Is it comfortable? Can they manage without help? And what if the little things we usually ignore are actually the most important things here?
 
-I didn’t think too much of it at the time.
+I didn’t think much of it back then.
 
 But then I started noticing something.
 
-In different design assignments, especially B2C products, senior citizens kept showing up as user personas. I remember seeing them in contexts involving products like Swiggy and Google.
+In different design assignments, mostly for B2C products, senior citizens kept showing up as personas. I remember seeing them with products like Swiggy and Google.
 
-" Different products. Different problems. Same demographic.
+" Different products. Different problems. Same people.
 
-And I started wondering: why are we suddenly talking so much about designing for an ageing population?
+So I started wondering, why are we suddenly talking so much about designing for older people?
 
 It’s not just about getting older.
 
-When we talk about ageing, we often jump straight to physical limitations. Bigger text, larger buttons, better contrast, simpler navigation.
+When we talk about ageing, we go straight to the physical stuff. Bigger text, bigger buttons, better contrast, simpler navigation.
 
-All important, obviously. But that’s not the entire picture.
+And yes, all of that is important. But it’s not the whole picture.
 
-Think about the number of everyday things that have quietly moved online. Banking, ordering food, booking appointments, paying bills, accessing information.
+Think about how many everyday things have quietly moved online. Banking, ordering food, booking appointments, paying bills, looking things up.
 
-For someone who has spent years using these services, the transition might feel natural. For someone encountering these interfaces later in life, it might be an entirely different experience.
+If you’ve been using these things for years, it probably feels normal. But if you’re seeing these screens for the first time later in life, it can be a completely different experience.
 
-And even that isn’t universal. Plenty of older adults are perfectly comfortable with technology. Others may struggle with specific interfaces, unfamiliar terminology or workflows.
+And even that’s not true for everyone. A lot of older people are perfectly comfortable with technology. Some get stuck on one particular screen, or a word they’ve never seen before, or the steps.
 
-" Age alone doesn’t tell us what someone can or cannot do.
+" Age alone doesn’t tell you what someone can or can’t do.
 
-So, are we actually designing for them?
+So are we actually designing for them?
 
 This is the part I keep coming back to.
 
-It’s easy to create a persona, give it a name, assign it an age and add a few pain points. It makes a case study look more complete.
+It’s very easy to make a persona. You give it a name, an age and a few pain points, and your case study looks more complete.
 
-But how often do we actually speak to older users? Observe how they use a product? Understand what makes them hesitate, what they find confusing, or what they have already figured out for themselves?
+But how often do we actually talk to older users? Or sit and watch them use something? Do we know what makes them hesitate, what confuses them, or what they’ve already figured out on their own?
 
-" A 65-year-old who uses digital banking every day and a 65-year-old who rarely uses a smartphone are not the same user.
+" A 65-year-old who does all their banking on an app and a 65-year-old who barely uses a smartphone are not the same user.
 
-And designing for both of them using one generic ‘senior citizen persona’ doesn’t really solve the problem.
+You can’t make one ‘senior citizen persona’ and expect it to work for both of them.
 
-Maybe the question shouldn’t be whether older adults are represented in our design briefs. Maybe it should be whether their actual experiences are represented in the final product.
+So maybe we’re asking the wrong question. It’s not “are older people in our design brief?” It’s “can you feel their experience in the final product?”
 
 A little experiment I’d like to try.
 
-I’d love to take an everyday digital experience and look at it through this lens.
+I’d love to take something we all use every day and look at it this way.
 
 Something familiar, like making a UPI payment.
 
-I’d speak to a few older adults, observe how they complete the task, understand where they feel confident and where they hesitate, and compare their experiences rather than assuming they all face the same challenges.
+I’d talk to a few older people and watch how they do it. Where do they feel confident? Where do they stop and think? And I’d compare what I see, instead of assuming they all struggle with the same things.
 
-Then I’d redesign the parts of the experience that genuinely need attention.
+Then I’d redesign only the parts that actually need it.
 
-Not simply make everything bigger or remove half the interface. The goal would be to make the experience clearer, more predictable and easier to navigate without taking away the user’s independence.
+And I don’t mean making everything bigger or removing half the screen. I want it to be clearer, more predictable and easier to get around, and they should still be able to do it all on their own.
 
-And I’d want to test the redesign with the same people.
+And then I’d test it with the same people.
 
-Because an accessible-looking interface and an interface that actually works for someone aren’t necessarily the same thing.
+Because looking accessible and actually working for someone are two very different things.
 
-Something I’m taking away from this.
+What I’m taking away from this.
 
-I think one of the easiest mistakes in product design is assuming we understand a user just because we’ve created a persona for them.
+I think it’s very easy to feel like you understand someone just because you made a persona for them.
 
-Older adults aren’t a special category of people who all need the same simplified interface. They’re people with different habits, abilities, levels of confidence and expectations.
+But older people aren’t one group that needs one simple screen. They’re people. They have different habits, different abilities, different levels of confidence, and they expect different things.
 
-And perhaps designing better for an ageing population can teach us something about designing better for everyone.
+And maybe, if we get better at designing for them, we get better at designing for everyone.
 
-" After all, most of us are only temporarily young users.
+" I mean, we’re all only young users for a while.
 
-~ Something to keep in mind the next time I add a persona to a design brief.
+~ Note to self, for the next time I add a persona to a design brief.
 
 === Curiosity Journal: Sheldon Cooper, a Burger, and the Perfect Ratio (https://pragativishwakarma.com/journal) ===
 Curiosity Journal / Design & Everyday Things
 
-Apparently, even a burger can teach us something about user experience.
+Apparently, even a burger can teach you something about user experience.
 
-I was thinking about something completely unrelated to design when I remembered a scene from The Big Bang Theory.
+I was thinking about something that had nothing to do with design, and I remembered this scene from The Big Bang Theory.
 
-Sheldon and the gang are at The Cheesecake Factory. Sheldon has been rather particular about where he eats, but after trying the restaurant’s burger, he makes an interesting observation.
+Sheldon and the gang are at The Cheesecake Factory. And you know Sheldon, he’s very particular about where he eats. But he tries the burger there, and he has thoughts.
 
-He thinks this burger is better than the Big Boy burger because it’s a single-decker rather than a double-decker.
+He thinks it’s better than the Big Boy burger, because it’s a single-decker and not a double-decker.
 
-And his reasoning?
+And his reason?
 
 " It has a much more satisfying meat-to-bun-to-condiment ratio.
 
-Now, this is a very Sheldon thing to say. Most people would simply say they liked the burger. Sheldon, apparently, needs to establish the structural superiority of its ingredients.
+This is such a Sheldon thing to say. Most people would just say, “oh, nice burger”. Sheldon has to explain the structure of it.
 
-But the more I thought about it, the more I started wondering: isn’t this essentially what we’re trying to get right in product design too?
+But the more I thought about it, the more I was like, wait, isn’t this exactly what we’re trying to do in product design?
 
-It’s not about having more. It’s about getting the balance right.
+It’s not about adding more. It’s about the balance.
 
-Think about a burger.
+Okay, think about a burger.
 
-You want enough meat to actually taste it. Enough bun to hold everything together. Enough condiments to complement the other ingredients without completely taking over.
+You want enough meat to actually taste it. Enough bun to hold it all together. And enough sauce to make everything better, without taking over.
 
-Add too much of one thing, and the whole experience changes.
+Too much of any one thing, and it’s a whole different burger.
 
-Too much bun? You’re mostly eating bread.
+Too much bun? You’re basically eating bread.
 
-Too much sauce? Everything else gets lost.
+Too much sauce? You can’t taste anything else.
 
-Too much filling? The burger becomes difficult to hold and eat.
+Too much filling? Good luck holding it.
 
 [burgers | Same ingredients, different proportions.]
 
-The ingredients haven’t necessarily become worse. It’s the proportions that have stopped working.
+The ingredients didn’t get worse. There’s just too much of one and not enough of the other.
 
-And that’s where I started seeing a connection with digital products.
+And that’s when I started thinking about apps.
 
-Now replace the burger ingredients with interface elements.
+Now swap the burger for an app.
 
-A product has its own ingredients.
+An app has its own ingredients too.
 
-There’s the primary task a user came to complete, the information they need to make a decision, the supporting features, and all the little interface elements that help them get through the experience.
+There’s the main thing you came to do, the information you need to decide, the extra features, and all the little bits on the screen that help you get through it.
 
-But what happens when the proportions are off?
+So what happens when the ratio is off?
 
-Imagine opening a food discovery app because you want to find somewhere good to eat.
+Let’s say you open a food app because you’re hungry and you want to find somewhere good to eat.
 
-Instead of helping you decide, it throws restaurant lists, filters, offers, ratings, categories, recommendations and endless options at you.
+And instead of helping you decide, it throws everything at you. Lists, filters, offers, ratings, categories, recommendations, and then more options.
 
-Technically, there’s a lot of functionality.
+I mean, technically, it does a lot.
 
 " But is there enough of what you actually came for?
 
-Or take a banking app. You open it to check your balance or make a quick payment, but have to navigate through multiple sections, promotional banners and secondary features before getting there.
+Or a banking app. You just want to check your balance or make a quick payment, but first you have to get past the sections, the promo banners and ten other things you didn’t ask for.
 
-The problem isn’t necessarily that these features shouldn’t exist.
+I’m not saying those features shouldn’t be there.
 
-Maybe they’re just taking up too much space in an experience where they aren’t the main ingredient.
+They’re just taking up too much space, when they’re not the main ingredient.
 
-The ratio changes with the person using the product.
+And everyone has their own perfect ratio.
 
-Here’s where I think the comparison gets even more interesting.
+This is the part I find even more interesting.
 
-There isn’t one universally perfect burger ratio. Some people want more cheese, some want extra sauce, and some would rather skip the onions entirely.
+There’s no one perfect burger, right? Some people want more cheese, some want extra sauce, and some don’t want onions anywhere near it.
 
-User needs work in much the same way.
+Users are the same.
 
-A first-time user might need more guidance and reassurance. A returning user might want fewer interruptions and quicker access to familiar tasks.
+If you’re using something for the first time, you might want a little more help. If you’ve used it a hundred times, you just want it to get out of your way.
 
-Someone exploring restaurants might enjoy browsing. Someone who’s hungry and already knows what they want probably doesn’t want to browse through 50 options.
+If you’re exploring restaurants, browsing is fun. If you’re hungry and you already know what you want, you don’t want to see 50 options.
 
-The same product can serve all these people, but the experience shouldn’t assume they all need the same proportions of information, guidance and functionality.
+The same app can work for all of these people. It just can’t assume they all want the same amount of everything.
 
-" Good design isn’t about finding one perfect ratio. It’s about understanding whose experience you’re trying to get right.
+" Good design isn’t about finding one perfect ratio. It’s about knowing whose burger you’re making.
 
 A little experiment I’d like to try.
 
-I’d love to take an existing app and look at its interface as if it were a burger.
+I’d love to take an app and look at it like it’s a burger.
 
-Pick one important user task and break the experience into its ingredients:
+Pick one important thing people do in it, and break it into ingredients:
 
-- The meat — The primary task or value the user came for.
-- The bun — The structure that holds the experience together — navigation, layout and hierarchy.
-- The condiments — Supporting information, features, prompts and additional actions.
+- The meat — The main thing the user came for.
+- The bun — What holds it all together: navigation, layout and hierarchy.
+- The condiments — Everything extra: supporting information, features, prompts and other actions.
 
-Then ask:
+And then ask:
 
-1. Is the primary task getting enough attention?
-2. Are supporting elements helping or distracting?
-3. Is there anything taking up space without adding much value?
-4. Would the experience improve if some elements were reduced, rearranged or removed?
+1. Is the main thing getting enough attention?
+2. Is the extra stuff helping, or just distracting?
+3. Is anything taking up space without really adding much?
+4. Would it feel better if I reduced, moved or removed something?
 
-I’d compare the original and revised experience and see whether the task becomes easier to complete.
+Then I’d compare the old one and the new one, and see if the task actually got easier.
 
-Not because fewer features automatically mean better design, but because every element should earn its place.
+Fewer features doesn’t always mean better design. But everything on the screen should earn its place.
 
-So, what’s the takeaway?
+So, what did the burger teach me?
 
-Sheldon was talking about a hamburger. I’m thinking about interfaces.
+Sheldon was talking about a burger. I’m thinking about screens.
 
-Both are reminders that adding more ingredients doesn’t automatically make the final product better.
+But it’s the same thing. Adding more doesn’t always make it better.
 
-Sometimes the difference between an experience that feels just right and one that feels overwhelming is simply how everything is put together.
+Sometimes “oh, this is nice” and “oh my god, this is too much” have the same ingredients. It’s just how you put them together.
 
 And now I can’t look at a burger without thinking about information hierarchy.
 
@@ -1486,7 +1486,7 @@ And now I can’t look at a burger without thinking about information hierarchy.
 
 === Curiosity Journal page: what's on it (https://pragativishwakarma.com/journal) ===
 Enter the rabbit hole. Notes, experiments and questions I couldn't let go of. The folders on the page:
-- Purpose of airplane wings: "I Had Three Hours and an Aircraft Wing to Stare At." (open to read)
+- Purpose of airplane wings: "I Had Three Hours and an Airplane Wing to Stare At." (open to read)
 - Colour Language: "What If We Could Write in Colours?" (open to read)
 - Ageing & Design: "Why Are Senior Citizens Suddenly in Every Design Brief?" (open to read)
 - Burger ratio and user needs: "Sheldon Cooper, a Burger, and the Perfect Ratio" (open to read)
