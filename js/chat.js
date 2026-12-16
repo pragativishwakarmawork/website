@@ -17,7 +17,9 @@
 
   // history items: { role, content, actions? }  (actions are kept for redrawing buttons; the relay ignores them)
   let history = [];
-  try { history = JSON.parse(sessionStorage.getItem(KEY)) || []; } catch { history = []; }
+  // Moving between pages keeps the chat; refreshing the page starts a new one
+  const refreshed = performance.getEntriesByType('navigation')[0]?.type === 'reload';
+  try { if (refreshed) sessionStorage.removeItem(KEY); history = JSON.parse(sessionStorage.getItem(KEY)) || []; } catch { history = []; }
   const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify(history)); } catch {} };
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
