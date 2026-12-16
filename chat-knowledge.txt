@@ -435,6 +435,15 @@ Crave: The Human Way to Discover Food
 Food recommendations from real people, not endless listings.
 Try the prototype ↗ Feedback form ↗
 01 Overview 02 Research 03 Strategy 04 Design 05 Testing 06 Outcome
+TL;DR
+Your friend knows a place. That's the app.
+The whole project in under 90 seconds. Tap any line for the full story.
+The problem So many listings, so many ratings, and you still end up asking a person where to eat. ↓
+The idea So I started with the person. Tell Crave your mood, find a food guide with your kind of taste, and just ask them. ↓
+What I did Interviews, six competitor apps, two personas, and then a prototype you can actually tap around in. ↓
+The reality check 5 people tried it. All 5 knew what each tab was for, and 4 got through without any confusion. Then someone asked if the guide gives tips or is more of a foodie buddy. Fair question. ↓
+What changed I redesigned three things because of what they said. I haven't tested those yet, so that's next. ↓
+What I learnt Clear beats clever. Yes, I know I'm saying that in a quirky TL;DR. ↓
 01 Overview
 Meet Crave
 Crave connects people looking for their next great meal with food lovers who already know where to find it.
@@ -742,6 +751,15 @@ UX Refresh for HDFC Bank
 Making everyday banking clearer, quicker and easier to navigate.
 Explore the prototype ↗ View on GitHub ↗
 01 Overview 02 Problem 03 What I heard 04 Users 05 User flow 06 Navigation problems 07 Existing to proposed 08 Improvements 09 Reflection 10 Takeaway
+TL;DR
+You opened the app to pay one bill. So where is it?
+The whole project in under 90 seconds. Tap any line for the full story.
+The problem HDFC Bank's old app could do a lot. It also wanted to show you all of it at once. ↓
+What I heard Too much going on, confusing navigation, and a credit card payment option playing hide and seek. ↓
+Who it's for Rahul, 31, wants it quick. Sunita, 56, wants to be sure. They're personas, but the app had to work for both. ↓
+What I did I kept the features and tidied up the mess. Everyday actions first, related services together, labels that make sense. ↓
+The fine print It's an unofficial concept, based on the old app. The bank has launched a new one since. No, I can't take credit for that. ↓
+What I learnt A screen that looks simple and a task that feels simple are two very different things. ↓
 01 Overview
 Overview
 Old app: This case study is about HDFC Bank’s old MobileBanking app. The bank has since replaced it with a redesigned one. See how my ideas compare
@@ -888,6 +906,15 @@ Pinterest Randomiser
 I save way too many pins and act on very few. So I built a web app that picks one random pin from your board, so you can stop scrolling and start making.
 Try the live app ↗
 01 Overview 02 The problem 03 Product experience 04 Under the hood 05 Challenges & learnings 06 The working product 07 What’s next
+TL;DR
+My Pinterest boards have Pinterest boards. I needed help.
+The whole project in under 90 seconds. Tap any line for the full story.
+The problem I save everything and make almost nothing. Scrolling felt productive. It was not. ↓
+The idea Pick a board, get one random pin, go make it. That's it, that's the app. ↓
+What I did Designed it, built it with AI and put it live, with a real Pinterest login and everything. ↓
+The drama The moment it went live, login kept sending me back to localhost. Very humbling. Fixed it, though. ↓
+The fine print Pinterest still has me on trial access, so login may not work for you. And I haven't measured if it gets people making more. ↓
+What I learnt Vague prompt, wrong result. I had to get very, very specific. ↓
 01 Overview
 Meet Pinterest Randomiser
 Connect your Pinterest account, pick a board, and the app gives you one random pin from it. That's it.
@@ -994,6 +1021,15 @@ View case study →
 Rebuilding my portfolio with AI
 I redesigned this site, directed AI to build it, and ended up with something I couldn't have made before: an AI version of me that shows you around.
 01 Overview 02 Before 03 Goals 04 Working with AI 05 Decisions 06 The AI agent 07 What broke 08 Outcome
+TL;DR
+I rebuilt this site with AI. Then I put an AI me inside it.
+The whole project in under 90 seconds. Tap any line for the full story.
+The problem My old portfolio was dark, glowy and very purple. I still love parts of it. Reading anything long on it, not so much. ↓
+What I did 3 days designing in Framer, 4 days building. I made the calls, AI wrote the code. ↓
+The fun part There's an AI agent that talks like me, takes you to the right page and even talks out loud. It's up in the menu bar, go say hi. ↓
+The drama It called my cat Duke a dog. Duke is the real boss here, so that got fixed. ↓
+The boring but important part It says it's AI, sticks to what's on my site and has a $5 monthly limit. ↓
+What I learnt AI gives you options fast. Knowing which one is right is still my job. ↓
 01 Overview
 From a portfolio I couldn't touch to one I keep shaping
 This is the site you're on right now. I designed it and made every product call, and AI wrote the code.
@@ -1156,6 +1192,15 @@ View case study →
 Stash
 A craft inventory app that looks at what you already own and shows you what you can make with it. I'm still working on this one, so the unfinished parts are marked.
 01 Overview 02 Problem 03 The idea 04 User flow 05 The data 06 Decisions 07 Screens 08 Where it stands
+TL;DR
+So many supplies. Absolutely no idea what to make.
+The whole project in under 90 seconds. Tap any line for the full story.
+The problem Buy supplies. Forget supplies. Buy more supplies. Make nothing. ↓
+The idea Stash knows what you already own and tells you what you can make with it. ↓
+The nerdy part I worked out what the app has to store and how it matches supplies to projects. Also, owning 100 g of clay doesn't mean all 100 g is free to use. ↓
+The big call No AI in the first version. Simple rules first, fancy things later. ↓
+Where it is now The thinking is done and the screens are on my desk. I haven't tested it with people yet. ↓
+What I want to know Will people come back to it? If not, it's just another list to keep updated. ↓
 01 Overview
 Know what you have, then make something with it
 Stash keeps track of your craft supplies and suggests projects you can actually make with them.
@@ -1667,6 +1712,7 @@ Enter the rabbit hole. Notes, experiments and questions I couldn't let go of. Th
 - https://pragativishwakarma.com/resume : Résumé
 - https://pragativishwakarma.com/journal : Curiosity Journal
 - https://pragativishwakarma.com/work/crave/ : Case study: Crave: The Human Way to Discover Food
+    - https://pragativishwakarma.com/work/crave/#tldr : Your friend knows a place. That's the app.
     - https://pragativishwakarma.com/work/crave/#overview : Meet Crave
     - https://pragativishwakarma.com/work/crave/#background : Project background & goal
     - https://pragativishwakarma.com/work/crave/#research : Understanding food discovery
@@ -1683,6 +1729,7 @@ Enter the rabbit hole. Notes, experiments and questions I couldn't let go of. Th
     - https://pragativishwakarma.com/work/crave/#outcome : Features & intended value
     - https://pragativishwakarma.com/work/crave/#reflection : Reflection & takeaways
 - https://pragativishwakarma.com/work/hdfc-ux-refresh/ : Case study: UX Refresh for HDFC Bank
+    - https://pragativishwakarma.com/work/hdfc-ux-refresh/#tldr : You opened the app to pay one bill. So where is it?
     - https://pragativishwakarma.com/work/hdfc-ux-refresh/#overview : Overview
     - https://pragativishwakarma.com/work/hdfc-ux-refresh/#problem : Problem statement
     - https://pragativishwakarma.com/work/hdfc-ux-refresh/#heard : What I heard
@@ -1695,6 +1742,7 @@ Enter the rabbit hole. Notes, experiments and questions I couldn't let go of. Th
     - https://pragativishwakarma.com/work/hdfc-ux-refresh/#reflection : Reflection
     - https://pragativishwakarma.com/work/hdfc-ux-refresh/#takeaway : Takeaway
 - https://pragativishwakarma.com/work/pinterest-randomiser/ : Case study: Pinterest Randomiser
+    - https://pragativishwakarma.com/work/pinterest-randomiser/#tldr : My Pinterest boards have Pinterest boards. I needed help.
     - https://pragativishwakarma.com/work/pinterest-randomiser/#overview : Meet Pinterest Randomiser
     - https://pragativishwakarma.com/work/pinterest-randomiser/#problem : Too many pins. Too little doing.
     - https://pragativishwakarma.com/work/pinterest-randomiser/#product-experience : From board to random pick
@@ -1703,6 +1751,7 @@ Enter the rabbit hole. Notes, experiments and questions I couldn't let go of. Th
     - https://pragativishwakarma.com/work/pinterest-randomiser/#working-product : See it in action
     - https://pragativishwakarma.com/work/pinterest-randomiser/#whats-next : Future iterations
 - https://pragativishwakarma.com/work/portfolio-rebuild/ : Case study: Rebuilding my portfolio with AI
+    - https://pragativishwakarma.com/work/portfolio-rebuild/#tldr : I rebuilt this site with AI. Then I put an AI me inside it.
     - https://pragativishwakarma.com/work/portfolio-rebuild/#overview : From a portfolio I couldn't touch to one I keep shaping
     - https://pragativishwakarma.com/work/portfolio-rebuild/#before : My first portfolio
     - https://pragativishwakarma.com/work/portfolio-rebuild/#goals : Same personality, more room to grow
@@ -1713,6 +1762,7 @@ Enter the rabbit hole. Notes, experiments and questions I couldn't let go of. Th
     - https://pragativishwakarma.com/work/portfolio-rebuild/#outcome : What I ended up shipping
     - https://pragativishwakarma.com/work/portfolio-rebuild/#reflection : Reflection & takeaways
 - https://pragativishwakarma.com/work/stash/ : Case study: Stash
+    - https://pragativishwakarma.com/work/stash/#tldr : So many supplies. Absolutely no idea what to make.
     - https://pragativishwakarma.com/work/stash/#overview : Know what you have, then make something with it
     - https://pragativishwakarma.com/work/stash/#problem : More supplies, still no idea what to make
     - https://pragativishwakarma.com/work/stash/#idea : From “What do I own?” to “What can I make?”

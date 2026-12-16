@@ -1412,3 +1412,28 @@ a.who-link:hover img { transform: scale(1.06); }
 .is-doing .ck-box::before { content: ""; width: 12px; height: 3px; border-radius: 2px; background: var(--accent); }
 .ck-state { font: 500 15px/28px var(--inter); color: #6b6763; white-space: nowrap; }
 .is-done .ck-state, .is-doing .ck-state { color: var(--accent-ink); }
+
+/* TL;DR: the 90-second version at the top of each case study */
+.cs-tldr { padding: 64px 0 0; scroll-margin-top: 60px; }
+.tldr-box { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 32px 56px; padding: clamp(24px, 4vw, 52px); border-radius: 28px; background: var(--accent-soft); }
+.tldr-tag { display: inline-block; margin: 0 0 18px; padding: 7px 14px; border-radius: 999px; background: var(--accent-ink); color: #fff; font: 700 14px/1 var(--syne); rotate: -4deg; }
+.tldr-head h2 { margin: 0; font: 700 clamp(26px, 3vw, 38px)/1.15 var(--syne); text-wrap: balance; }
+.tldr-note { margin: 16px 0 0; font: 400 15px/1.5 var(--inter); color: #555; }
+.tldr-box ol { margin: 0; padding: 0; list-style: none; }
+.tldr-box li + li { border-top: 1px solid color-mix(in srgb, var(--accent-ink) 18%, transparent); }
+.tldr-box li a { display: grid; grid-template-columns: 136px minmax(0, 1fr) 16px; gap: 4px 20px; padding: 15px 0; color: var(--ink); }
+.tldr-box li:first-child a { padding-top: 0; }
+.tldr-box li:last-child a { padding-bottom: 0; }
+.tldr-box li b { font: 600 16px/1.5 var(--urbanist); color: var(--accent-ink); }
+.tldr-box li span { font: 400 17px/1.5 var(--inter); }
+.tldr-box li i { font: 400 15px/1.7 var(--inter); color: var(--accent-ink); transition: translate .2s; }
+.tldr-box li a:hover i { translate: 0 4px; }
+.tldr-box li a:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 4px; border-radius: 8px; }
+@media (max-width: 900px) { .tldr-box { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 600px) {
+  .cs-tldr { padding-top: 36px; }
+  .tldr-box li a { grid-template-columns: minmax(0, 1fr) 16px; }
+  .tldr-box li span { grid-column: 1 / -1; font-size: 16px; }
+  .tldr-box li i { grid-row: 1; grid-column: 2; }
+}
+@media (prefers-reduced-motion: reduce) { .tldr-box li i { transition: none; } }
