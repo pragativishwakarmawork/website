@@ -12,7 +12,7 @@ PROJECT STORE
 1x AI agent + portfolio LIVE
 1x Crave LIVE
 1x HDFC UX refresh LIVE
-1x Stash SOON
+1x Stash WIP
 1x Parcel SOON
 ------------------------
 TOTAL 6
@@ -66,7 +66,7 @@ Project type:
 Product build (Web App)
 My role:
 Product ideation UX strategy
-Coming soon
+See the work in progress
 Parcel
 All your orders from different stores in one place. See what's arriving, what's paid and what's still pending, without opening every store's app.
 Project type:
@@ -360,7 +360,8 @@ Live
 Stash You probably already have the supplies for your next craft project. Stash shows you what you have and what you can make with it, before you go and buy more.
 Product build (Web App)
 Product ideation, UX strategy
-Coming soon
+In progress
+→
 06
 Parcel All your orders from different stores in one place. See what's arriving, what's paid and what's still pending, without opening every store's app.
 Product concept (Mobile App)
@@ -1150,6 +1151,146 @@ A food discovery app that connects you with foodies who actually know the good s
 Product design UX research
 View case study →
 
+=== Case study: Stash (https://pragativishwakarma.com/work/stash/) ===
+← All work
+Stash
+A craft inventory app that looks at what you already own and shows you what you can make with it. I'm still working on this one, so the unfinished parts are marked.
+01 Overview 02 Problem 03 The idea 04 User flow 05 The data 06 Decisions 07 Screens 08 Where it stands
+01 Overview
+Know what you have, then make something with it
+Stash keeps track of your craft supplies and suggests projects you can actually make with them.
+The product thinking is in place: the problem, the user flow, the first version and how the suggestions work. The UI is still in progress, and I haven't tested it with people yet.
+Project type
+Product build · Web app
+My role
+Product ideation UX strategy
+Status
+In progress Designing the UI
+02 The problem
+More supplies, still no idea what to make
+You buy supplies for an idea, put them away and forget what you have. Then you buy more, and you still can't decide what to make.
+The thought I'm designing for
+“I have so many things to make, so many supplies, and somehow absolutely no idea what to make today.”
+Who it's for
+People who make things in their spare time, and collect materials faster than they use them.
+Clay Jewellery Painting Crochet Sewing Scrapbooking DIY
+Hypothesis If Stash keeps suggesting projects people can make with what they already have, it'll be easier to start, and they'll come back.
+A guess to test, not a result.
+Planned Interviews with crafters
+How they store, track and forget their supplies today
+03 The idea
+From “What do I own?” to “What can I make?”
+A list of supplies only tells you what you own. I want Stash to be a creative companion that happens to know your inventory.
+01 Inventory
+What I have. Materials, colours, sizes and how much is left.
+02 Ideas
+What I could make. Projects matched to those materials.
+03 Making
+What I actually create. Pick one, plan it and start.
+04 User flow
+From a box of supplies to a weekend project
+1 Add the supplies you own
+2 See projects that match them
+3 Check what each one needs
+4 Accept, schedule or decline
+5 Start making
+One small decision at the end of the week
+Open Stash on a Friday, look at a suggestion and choose one of three things.
+Accept
+Make it. It goes to your upcoming projects.
+Schedule
+Good idea, wrong weekend. Save it for later.
+Decline
+Not interested. Show me something else.
+05 The data behind it
+How Stash knows what you can make
+A suggestion is only useful if the inventory behind it is right. So I worked out what Stash needs to store first, and then how it uses it.
+What it stores
+Each supply has a name, category, quantity and unit. Colour, size, a photo and notes can be added too. This is sample data.
+Material Category Quantity
+White polymer clay Clay 100 g
+Pink polymer clay Clay 50 g
+Gold jump rings Jewellery 20 pieces
+Embroidery thread Thread 3 skeins
+Acrylic paint Paint 2 tubes
+How it matches
+Stash compares what a project needs with what's in the inventory, and says clearly if something is missing. Here are two examples using the supplies above.
+Project Needs What Stash finds Result
+Flower earrings White clay, pink clay, gold findings All three You can make this
+Beaded bracelet Beads, gold findings Gold findings only Missing: beads
+Owned isn't the same as available
+You might own 100 g of clay, but 40 g is already saved for another project. A later version should only count what's free, so two projects don't end up promising the same clay.
+White polymer clay 100 g owned
+60 g Free to use
+40 g Saved for a project
+06 Key decisions
+What goes first, and what can wait
+Simple rules before AI
+The tempting option
+Let AI come up with project ideas from day one.
+What I chose
+Start with clear rules: does this project's list match your inventory? The main experience should work without AI.
+Typing before photos
+The tempting option
+Take a photo and let the app recognise the material.
+What I chose
+Start with adding supplies by hand. Photo recognition can come later.
+Doable ideas over endless inspiration
+The tempting option
+Show lots of beautiful projects.
+What I chose
+Show projects that fit your supplies, with the time, the difficulty and anything missing.
+First version and later
+Area First version Later
+Adding supplies By hand, with quantities and units From a photo
+Keeping it updated Edit or delete any time Goes down as you use materials
+Suggestions Matched by simple rules Learns from what you accept and decline
+Missing supplies Shown on each project Turned into a shopping list
+Choosing Accept, schedule or decline Filter by time, difficulty and craft
+07 Screens
+The UI is on my desk right now
+In progress Inventory, suggestions and project screens
+Desktop and mobile. I'll add them here as they're ready.
+08 Where it stands
+What's done and what's left
+3 of 7 done
+Product brief
+The problem, the audience and the first version
+Done
+User flow
+From adding supplies to starting a project
+Done
+Matching rules
+The logic for the first version, on paper
+Done
+UI design
+Inventory, suggestions and project screens
+In progress
+Similar apps
+A proper look at how they connect supplies to projects
+Planned
+User interviews
+How crafters keep track of supplies today
+Planned
+Usability testing
+Can people add supplies and choose a project easily?
+Planned
+What I still need to find out
+The big one: are the suggestions useful enough that people come back?
+If they aren't, Stash is just another list to keep updated. That's the first thing I want to test.
+Also on my list
+01 Is adding supplies too much work?
+The suggestions only work if people are willing to add what they own.
+02 How should supplies be grouped?
+By craft, by material, or both.
+03 Where do the projects come from?
+A library I put together, ideas people add themselves, or both.
+Next project
+Pinterest Randomiser
+I save way too many pins and act on very few. So I built a web app that picks one random pin from your board, so you can stop scrolling and start making.
+Product design AI-assisted build
+View case study →
+
 === Curiosity Journal: I Had Three Hours and an Airplane Wing to Stare At. (https://pragativishwakarma.com/journal) ===
 Curiosity Journal / Aviation
 
@@ -1571,3 +1712,13 @@ Enter the rabbit hole. Notes, experiments and questions I couldn't let go of. Th
     - https://pragativishwakarma.com/work/portfolio-rebuild/#broke : What went wrong, and what it taught me
     - https://pragativishwakarma.com/work/portfolio-rebuild/#outcome : What I ended up shipping
     - https://pragativishwakarma.com/work/portfolio-rebuild/#reflection : Reflection & takeaways
+- https://pragativishwakarma.com/work/stash/ : Case study: Stash
+    - https://pragativishwakarma.com/work/stash/#overview : Know what you have, then make something with it
+    - https://pragativishwakarma.com/work/stash/#problem : More supplies, still no idea what to make
+    - https://pragativishwakarma.com/work/stash/#idea : From “What do I own?” to “What can I make?”
+    - https://pragativishwakarma.com/work/stash/#flow : From a box of supplies to a weekend project
+    - https://pragativishwakarma.com/work/stash/#data : How Stash knows what you can make
+    - https://pragativishwakarma.com/work/stash/#decisions : What goes first, and what can wait
+    - https://pragativishwakarma.com/work/stash/#screens : The UI is on my desk right now
+    - https://pragativishwakarma.com/work/stash/#status : What's done and what's left
+    - https://pragativishwakarma.com/work/stash/#next : What I still need to find out

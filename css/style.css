@@ -1382,3 +1382,33 @@ a.who-link:hover img { transform: scale(1.06); }
 .cs-showcase .decisions { grid-template-columns: 1fr; gap: 12px; }
 .cs-showcase .decision { padding: 22px 26px; }
 .cs-showcase .decision h4 { margin-top: 0; }
+
+/* Stash: how much of a material is free to use, drawn to scale */
+.cs-stock { margin: 8px 0 0; padding: clamp(18px, 3vw, 32px); border-radius: 22px; background: #fff; border: 1px solid #ece6ee; }
+.cs-stock figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; margin-bottom: 16px; font: 400 16px var(--inter); color: #555; }
+.cs-stock figcaption b { font: 600 18px var(--urbanist); color: var(--ink); }
+.cs-stock ul { display: flex; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.cs-stock li { display: grid; align-content: start; gap: 4px; min-width: 0; padding: 18px clamp(12px, 2vw, 22px); border-radius: 12px; font: 400 15px/1.4 var(--inter); }
+.cs-stock li b { font: 700 clamp(20px, 2.6vw, 28px)/1.1 var(--urbanist); }
+.cs-stock .is-free { background: var(--accent-ink); color: #fff; }
+.cs-stock .is-held { background: repeating-linear-gradient(135deg, var(--accent-soft) 0 10px, #fff 10px 20px); box-shadow: inset 0 0 0 1px var(--accent-ink); color: var(--accent-ink); }
+@media (max-width: 760px) { .cs-table tbody th { width: auto; } }
+/* Stash: small text needs the darker green (white on pistachio is only 3.6:1) */
+.case-study[style*="#699407"] :is(.status-pill.in-progress, .hyp-tag, .step-n) { background: var(--accent-ink); color: var(--accent-soft); }
+.case-study[style*="#699407"] :is(.cs-num, .decision-n, .cs-toc a span) { color: var(--accent-ink); }
+.case-study[style*="#699407"] .btn-dark { --fill: var(--accent-ink); }
+
+/* Checklist: what's done, in progress and planned */
+.cs-check .label { margin: 0 0 8px; }
+.cs-check ul { margin: 0; padding: 0; list-style: none; }
+.cs-check li { display: grid; grid-template-columns: 28px 1fr auto; gap: 4px 18px; align-items: start; padding: 20px 0; border-top: 1px solid #ece6e2; }
+.cs-check li:last-child { border-bottom: 1px solid #ece6e2; }
+.cs-check h3 { margin: 0; font: 600 19px/28px var(--urbanist); color: var(--ink); }
+.cs-check li p { margin: 2px 0 0; font: 400 16px/1.5 var(--inter); color: #555; }
+.ck-box { display: grid; place-items: center; box-sizing: border-box; width: 28px; height: 28px; border-radius: 9px; border: 2px solid #b9b5b0; background: #fff; }
+.ck-box svg { width: 18px; height: 18px; fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.is-done .ck-box { background: var(--accent); border-color: var(--accent); }
+.is-doing .ck-box { border-color: var(--accent); }
+.is-doing .ck-box::before { content: ""; width: 12px; height: 3px; border-radius: 2px; background: var(--accent); }
+.ck-state { font: 500 15px/28px var(--inter); color: #6b6763; white-space: nowrap; }
+.is-done .ck-state, .is-doing .ck-state { color: var(--accent-ink); }

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stash — Pragati Vishwakarma</title>
+<meta name="description" content="You probably already have the supplies for your next craft project. Stash shows you what you have and what you can make with it, before you go and buy more.">
+<meta property="og:title" content="Stash — Pragati Vishwakarma">
+<meta property="og:description" content="You probably already have the supplies for your next craft project. Stash shows you what you have and what you can make with it, before you go and buy more.">
+<meta property="og:image" content="https://pragativishwakarma.com/images/og/stash.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../images/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Poppins:wght@600&family=Geist:wght@400;500;600&family=Inter:wght@400;500;600&family=Syne:wght@400;700&family=Urbanist:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/style.css?v=1797419226">
+</head>
+<body>
+<header class="nav">
+  <a class="nav-logo" href="../../" aria-label="Pragati — home"><img src="../../images/logo.svg" alt="Pragati"></a>
+  <nav class="nav-links">
+    <a href="../../work" aria-current="page">Work</a>
+    <a href="../../journal">Journal</a>
+    <a href="../../about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="../../resume">RESUME</a>
+  <button class="nav-toggle" aria-expanded="false">MENU</button>
+</header>
+<main class="case-study" style="--accent:#699407;--accent-ink:#384704;--accent-soft:#F4FDCE">
+<section class="page-head cs-head"><div class="hero-grid"></div><div class="wrap">
+  <a class="back-link" href="../../work" data-cursor="Click to go back">←︎ All work</a>
+  <div class="cs-hero">
+    <div class="cs-hero-copy">
+      <h1>Stash</h1>
+      <p>A craft inventory app that looks at what you already own and shows you what you can make with it. I&#x27;m still working on this one, so the unfinished parts are marked.</p>
+      <div class="cs-links"></div>
+    </div>
+    <div class="cs-hero-img"><img src="../../images/project-stash.webp" alt="Stash preview"></div>
+  </div>
+  <nav class="cs-toc" aria-label="On this page"><a href="#overview"><span>01</span>Overview</a><a href="#problem"><span>02</span>Problem</a><a href="#idea"><span>03</span>The idea</a><a href="#flow"><span>04</span>User flow</a><a href="#data"><span>05</span>The data</a><a href="#decisions"><span>06</span>Decisions</a><a href="#screens"><span>07</span>Screens</a><a href="#status"><span>08</span>Where it stands</a></nav>
+</div></section>
+<section class="cs-section" id="overview">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">01 <span>Overview</span></p><h2 class="cs-title">Know what you have, then make something with it</h2></div></div>
+    <div class="cs-overview">
+      <div><p class="cs-lead">Stash keeps track of your craft supplies and suggests projects you can actually make with them.</p><p class="cs-text cs-after-lead">The product thinking is in place: the problem, the user flow, the first version and how the suggestions work. The UI is still in progress, and I haven&#x27;t tested it with people yet.</p></div>
+      <aside class="cs-meta"><div><p class="label">Project type</p><p class="cs-meta-val">Product build · Web app</p></div><div><p class="label">My role</p><div class="tags"><span class="tag">Product ideation</span><span class="tag">UX strategy</span></div></div><div><p class="label">Status</p><span class="status-pill in-progress">In progress</span><small class="status-note">Designing the UI</small></div></aside>
+    </div>
+  </div>
+</section>
+<section class="cs-section" id="problem">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">02 <span>The problem</span></p><h2 class="cs-title">More supplies, still no idea what to make</h2></div><div class="cs-headtext is-under"><div class="cs-prose"><p class="cs-text">You buy supplies for an idea, put them away and forget what you have. Then you buy more, and you still can&#x27;t decide what to make.</p></div></div></div>
+    <div class="cs-question"><p class="label">The thought I&#x27;m designing for</p><p>“I have so many things to make, so many supplies, and somehow absolutely no idea what to make today.”</p></div><div class="cs-subrow"><div class="cs-subhead"><h3 class="cs-sub">Who it&#x27;s for</h3></div><div><div class="cs-prose"><p class="cs-text">People who make things in their spare time, and collect materials faster than they use them.</p></div></div></div><div class="chips chips-lg"><span>Clay</span><span>Jewellery</span><span>Painting</span><span>Crochet</span><span>Sewing</span><span>Scrapbooking</span><span>DIY</span></div><div class="hypothesis"><span class="hyp-tag">Hypothesis</span><p>If Stash keeps suggesting projects people can make with what they already have, it&#x27;ll be easier to start, and they&#x27;ll come back.</p><small>A guess to test, not a result.</small></div><div class="cs-placeholder" role="img" aria-label="Interviews with crafters (planned)"><span class="status-pill exploring">Planned</span><p>Interviews with crafters</p><small>How they store, track and forget their supplies today</small></div>
+  </div>
+</section>
+<section class="cs-section" id="idea">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">03 <span>The idea</span></p><h2 class="cs-title">From “What do I own?” to “What can I make?”</h2></div><div class="cs-headtext is-under"><div class="cs-prose"><p class="cs-text">A list of supplies only tells you what you own. I want Stash to be a creative companion that happens to know your inventory.</p></div></div></div>
+    <div class="decisions "><div class="decision"><span class="decision-n">01</span><h4>Inventory</h4><p>What I have. Materials, colours, sizes and how much is left.</p></div><div class="decision"><span class="decision-n">02</span><h4>Ideas</h4><p>What I could make. Projects matched to those materials.</p></div><div class="decision"><span class="decision-n">03</span><h4>Making</h4><p>What I actually create. Pick one, plan it and start.</p></div></div>
+  </div>
+</section>
+<section class="cs-section" id="flow">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">04 <span>User flow</span></p><h2 class="cs-title">From a box of supplies to a weekend project</h2></div></div>
+    <ol class="flow"><li><span class="step-n">1</span><span class="step-t">Add the supplies you own</span></li><li><span class="step-n">2</span><span class="step-t">See projects that match them</span></li><li><span class="step-n">3</span><span class="step-t">Check what each one needs</span></li><li><span class="step-n">4</span><span class="step-t">Accept, schedule or decline</span></li><li><span class="step-n">5</span><span class="step-t">Start making</span></li></ol><div class="cs-subrow"><div class="cs-subhead"><h3 class="cs-sub">One small decision at the end of the week</h3></div><div><div class="cs-prose"><p class="cs-text">Open Stash on a Friday, look at a suggestion and choose one of three things.</p></div></div></div><div class="decisions "><div class="decision"><h4>Accept</h4><p>Make it. It goes to your upcoming projects.</p></div><div class="decision"><h4>Schedule</h4><p>Good idea, wrong weekend. Save it for later.</p></div><div class="decision"><h4>Decline</h4><p>Not interested. Show me something else.</p></div></div>
+  </div>
+</section>
+<section class="cs-section" id="data">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">05 <span>The data behind it</span></p><h2 class="cs-title">How Stash knows what you can make</h2></div><div class="cs-headtext is-under"><div class="cs-prose"><p class="cs-text">A suggestion is only useful if the inventory behind it is right. So I worked out what Stash needs to store first, and then how it uses it.</p></div></div></div>
+    <div class="cs-subrow"><div class="cs-subhead"><h3 class="cs-sub">What it stores</h3></div><div><div class="cs-prose"><p class="cs-text">Each supply has a name, category, quantity and unit. Colour, size, a photo and notes can be added too. This is sample data.</p></div></div></div><div class="cs-table-wrap"><table class="cs-table"><thead><tr><th scope="col">Material</th><th scope="col">Category</th><th scope="col">Quantity</th></tr></thead><tbody><tr><th scope="row">White polymer clay</th><td data-col="Category">Clay</td><td data-col="Quantity">100 g</td></tr><tr><th scope="row">Pink polymer clay</th><td data-col="Category">Clay</td><td data-col="Quantity">50 g</td></tr><tr><th scope="row">Gold jump rings</th><td data-col="Category">Jewellery</td><td data-col="Quantity">20 pieces</td></tr><tr><th scope="row">Embroidery thread</th><td data-col="Category">Thread</td><td data-col="Quantity">3 skeins</td></tr><tr><th scope="row">Acrylic paint</th><td data-col="Category">Paint</td><td data-col="Quantity">2 tubes</td></tr></tbody></table></div><div class="cs-subrow"><div class="cs-subhead"><h3 class="cs-sub">How it matches</h3></div><div><div class="cs-prose"><p class="cs-text">Stash compares what a project needs with what&#x27;s in the inventory, and says clearly if something is missing. Here are two examples using the supplies above.</p></div></div></div><div class="cs-table-wrap"><table class="cs-table"><thead><tr><th scope="col">Project</th><th scope="col">Needs</th><th scope="col">What Stash finds</th><th scope="col">Result</th></tr></thead><tbody><tr><th scope="row">Flower earrings</th><td data-col="Needs">White clay, pink clay, gold findings</td><td data-col="What Stash finds">All three</td><td data-col="Result">You can make this</td></tr><tr><th scope="row">Beaded bracelet</th><td data-col="Needs">Beads, gold findings</td><td data-col="What Stash finds">Gold findings only</td><td data-col="Result">Missing: beads</td></tr></tbody></table></div><div class="cs-subrow"><div class="cs-subhead"><h3 class="cs-sub">Owned isn&#x27;t the same as available</h3></div><div><div class="cs-prose"><p class="cs-text">You might own 100 g of clay, but 40 g is already saved for another project. A later version should only count what&#x27;s free, so two projects don&#x27;t end up promising the same clay.</p></div></div></div><figure class="cs-stock"><figcaption><b>White polymer clay</b><span>100 g owned</span></figcaption><ul><li class="is-free" style="flex:60"><b>60 g</b><span>Free to use</span></li><li class="is-held" style="flex:40"><b>40 g</b><span>Saved for a project</span></li></ul></figure>
+  </div>
+</section>
+<section class="cs-section" id="decisions">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">06 <span>Key decisions</span></p><h2 class="cs-title">What goes first, and what can wait</h2></div></div>
+    <div class="challenges"><div class="ch-item"><h4 class="ch-title">Simple rules before AI</h4><div class="ch-row"><div><p class="label">The tempting option</p><p>Let AI come up with project ideas from day one.</p></div><div><p class="label">What I chose</p><p>Start with clear rules: does this project&#x27;s list match your inventory? The main experience should work without AI.</p></div></div></div><div class="ch-item"><h4 class="ch-title">Typing before photos</h4><div class="ch-row"><div><p class="label">The tempting option</p><p>Take a photo and let the app recognise the material.</p></div><div><p class="label">What I chose</p><p>Start with adding supplies by hand. Photo recognition can come later.</p></div></div></div><div class="ch-item"><h4 class="ch-title">Doable ideas over endless inspiration</h4><div class="ch-row"><div><p class="label">The tempting option</p><p>Show lots of beautiful projects.</p></div><div><p class="label">What I chose</p><p>Show projects that fit your supplies, with the time, the difficulty and anything missing.</p></div></div></div></div><div class="cs-subhead"><h3 class="cs-sub">First version and later</h3></div><div class="cs-table-wrap"><table class="cs-table"><thead><tr><th scope="col">Area</th><th scope="col">First version</th><th scope="col">Later</th></tr></thead><tbody><tr><th scope="row">Adding supplies</th><td data-col="First version">By hand, with quantities and units</td><td data-col="Later">From a photo</td></tr><tr><th scope="row">Keeping it updated</th><td data-col="First version">Edit or delete any time</td><td data-col="Later">Goes down as you use materials</td></tr><tr><th scope="row">Suggestions</th><td data-col="First version">Matched by simple rules</td><td data-col="Later">Learns from what you accept and decline</td></tr><tr><th scope="row">Missing supplies</th><td data-col="First version">Shown on each project</td><td data-col="Later">Turned into a shopping list</td></tr><tr><th scope="row">Choosing</th><td data-col="First version">Accept, schedule or decline</td><td data-col="Later">Filter by time, difficulty and craft</td></tr></tbody></table></div>
+  </div>
+</section>
+<section class="cs-section" id="screens">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">07 <span>Screens</span></p><h2 class="cs-title">The UI is on my desk right now</h2></div></div>
+    <div class="cs-placeholder" role="img" aria-label="Inventory, suggestions and project screens (in progress)"><span class="status-pill in-progress">In progress</span><p>Inventory, suggestions and project screens</p><small>Desktop and mobile. I&#x27;ll add them here as they&#x27;re ready.</small></div>
+  </div>
+</section>
+<section class="cs-section" id="status">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><p class="cs-num">08 <span>Where it stands</span></p><h2 class="cs-title">What&#x27;s done and what&#x27;s left</h2></div></div>
+    <div class="cs-check"><p class="label">3 of 7 done</p><ul><li class="is-done"><span class="ck-box" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span><div><h3>Product brief</h3><p>The problem, the audience and the first version</p></div><span class="ck-state">Done</span></li><li class="is-done"><span class="ck-box" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span><div><h3>User flow</h3><p>From adding supplies to starting a project</p></div><span class="ck-state">Done</span></li><li class="is-done"><span class="ck-box" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span><div><h3>Matching rules</h3><p>The logic for the first version, on paper</p></div><span class="ck-state">Done</span></li><li class="is-doing"><span class="ck-box" aria-hidden="true"></span><div><h3>UI design</h3><p>Inventory, suggestions and project screens</p></div><span class="ck-state">In progress</span></li><li class="is-todo"><span class="ck-box" aria-hidden="true"></span><div><h3>Similar apps</h3><p>A proper look at how they connect supplies to projects</p></div><span class="ck-state">Planned</span></li><li class="is-todo"><span class="ck-box" aria-hidden="true"></span><div><h3>User interviews</h3><p>How crafters keep track of supplies today</p></div><span class="ck-state">Planned</span></li><li class="is-todo"><span class="ck-box" aria-hidden="true"></span><div><h3>Usability testing</h3><p>Can people add supplies and choose a project easily?</p></div><span class="ck-state">Planned</span></li></ul></div>
+  </div>
+</section>
+<section class="cs-section is-dark" id="next">
+  <div class="wrap">
+    <div class="cs-headrow is-solo"><div><h2 class="cs-title">What I still need to find out</h2></div></div>
+    <div class="reflect">
+  <p class="reflect-lead">The big one: are the suggestions useful enough that people come back?</p>
+  <div class="reflect-side"><p class="cs-text">If they aren&#x27;t, Stash is just another list to keep updated. That&#x27;s the first thing I want to test.</p></div>
+</div>
+<p class="label reflect-label">Also on my list</p>
+<div class="takeaways"><div class="takeaway"><span>01</span><h4>Is adding supplies too much work?</h4><p>The suggestions only work if people are willing to add what they own.</p></div><div class="takeaway"><span>02</span><h4>How should supplies be grouped?</h4><p>By craft, by material, or both.</p></div><div class="takeaway"><span>03</span><h4>Where do the projects come from?</h4><p>A library I put together, ideas people add themselves, or both.</p></div></div>
+  </div>
+</section>
+<section class="cs-next"><div class="wrap">
+  <a class="next-card" href="../../work/pinterest-randomiser/" style="--accent:#E60023;--accent-ink:#B8001C;--accent-soft:#FFF0F2" data-cursor="Next project">
+    <div class="next-img"><img src="../../images/project-pinterest.webp" alt="" loading="lazy"></div>
+    <div class="next-copy">
+      <p class="label">Next project</p>
+      <h2>Pinterest Randomiser</h2>
+      <p class="next-desc">I save way too many pins and act on very few. So I built a web app that picks one random pin from your board, so you can stop scrolling and start making.</p>
+      <div class="tags"><span class="tag">Product design</span><span class="tag">AI-assisted build</span></div>
+      <span class="next-go">View case study <b>→︎</b></span>
+    </div>
+  </a>
+</div></section>
+</main>
+<footer class="footer" id="contact">
+  <div class="wrap footer-inner">
+    <div>
+      <h2>Let’s <em>Chat.</em></h2>
+      <div class="socials">
+        <a href="mailto:pragativishwakarma.work@gmail.com" aria-label="Email" data-cursor="Email me"><img src="../../icons/gmail.svg" alt=""></a>
+        <a href="https://www.linkedin.com/in/pragativishwakarma-design/" target="_blank" rel="noopener" aria-label="LinkedIn" data-cursor="LinkedIn"><img src="../../icons/linkedin.svg" alt=""></a>
+        <a href="https://www.behance.net/pragativishwakarma" target="_blank" rel="noopener" aria-label="Behance" data-cursor="Behance"><img src="../../icons/behance.svg" alt=""></a>
+        <a href="https://www.instagram.com/pragati.irl/" target="_blank" rel="noopener" aria-label="Instagram" data-cursor="Instagram"><img src="../../icons/instagram.svg" alt=""></a>
+      </div>
+      <p class="copyright">© 2026 Pragati. All rights reserved. Please don’t copy, steal, or “get inspired” a little too hard — I see you. Every pixel, brushstroke, and late-night idea here was made with too much coffee, too little sleep, and a whole lot of love. Respect the craft, share the vibes, and remember: creative karma is real.</p>
+    </div>
+    <div class="footer-art">
+      <a class="disc" href="../../resume" target="_blank" rel="noopener" aria-label="Download my resume" data-cursor="Grab my resume"><img src="../../icons/resume-sticker.svg" alt="Click here for resume"></a>
+      <a class="sticker" href="mailto:pragativishwakarma.work@gmail.com" aria-label="Worked with me? Email me" data-cursor="Leave me a note"><img src="../../images/sticker-lets-chat.svg" alt="Worked with me? Leave me a note"></a>
+      <a class="girl-link" href="../../about#me-and-duke" aria-label="Meet me and Duke" data-cursor="Meet me + Duke"><img class="girl" src="../../images/footer-pragati.webp" width="595" height="595" alt="3D illustration of Pragati at her laptop with her cat" loading="lazy"></a>
+    </div>
+  </div>
+</footer>
+<dialog class="note-window" aria-label="Pop-up window" data-cursor="Click outside to close" data-resizable>
+  <div class="note-bar" data-cursor="Drag to move">
+    <div class="lights"><button class="light-close" type="button" aria-label="Close" data-cursor="Close"></button><span></span><span></span></div>
+    <p class="note-bar-title"></p>
+  </div>
+  <div class="note-scroll" data-cursor=""></div>
+</dialog>
+
+<div class="cursor-label" popover="manual" aria-hidden="true"></div>
+<script src="../../js/main.js?v=1797419226"></script>
+<script src="../../js/chat.js?v=1797419226" data-api="https://pragati-chat.pragativishwakarma.workers.dev" defer></script>
+</body>
+</html>
