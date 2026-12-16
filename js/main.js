@@ -228,6 +228,8 @@ document.querySelectorAll('[data-resizable]').forEach((win) => {
       if (!start) return;
       const dx = e.clientX - start.x, dy = e.clientY - start.y;
       const maxW = innerWidth - 16, maxH = innerHeight - 16;
+      // Keep the pop-up's height when only its width changes, or it grows to fit the whole article and can't scroll
+      if (isNote && !win.style.height) win.style.height = start.h + 'px';
       if (dir.includes('e') || dir.includes('w')) {
         const w = start.w + (dir.includes('e') ? dx : -dx) * 2;
         win.style.width = Math.max(min.w, Math.min(maxW, w)) + 'px';

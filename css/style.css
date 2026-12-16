@@ -579,7 +579,12 @@ a.who-link:hover img { transform: scale(1.06); }
 .rz-ne { top: 0; right: 0; cursor: nesw-resize; } .rz-sw { bottom: 0; left: 0; cursor: nesw-resize; }
 .rz-nw { top: 0; left: 0; cursor: nwse-resize; } .rz-se { bottom: 0; right: 0; cursor: nwse-resize; }
 .is-resizing, .is-resizing * { user-select: none; }
-.note-window.is-sized { max-height: none; max-width: none; }
+.note-window.is-sized { max-height: calc(100vh - 16px); max-width: calc(100vw - 16px); }
+/* Leave the scrollbar clear of the resize handle on the right edge */
+@media (hover: hover) and (pointer: fine) {
+  .rz-e { width: 6px; }
+  .note-window .note-scroll, .finder .folders { margin-right: 6px; }
+}
 @media (hover: none), (pointer: coarse) { .rz { display: none; } }
 
 .note-window.is-zoom:not(.is-sized) { width: min(1240px, 94vw); height: min(92vh, 1040px); max-width: none; max-height: none; }

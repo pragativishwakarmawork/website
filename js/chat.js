@@ -187,11 +187,21 @@
 
   // ---------- talking to the relay
   let busy = false;
+  // Which page the visitor is on, and which sections are on screen, so "this page" makes sense to the agent.
+  function whereAmI() {
+    const path = location.pathname.replace(/index\.html$/, '').replace(/\.html$/, '');
+    const sections = [...document.querySelectorAll('main [id]')].filter((n) => {
+      if (!n.matches('section, div, article, li')) return false;
+      const b = n.getBoundingClientRect();
+      return b.height > 0 && b.top < innerHeight * 0.6 && b.bottom > innerHeight * 0.25;
+    }).map((n) => n.id).slice(0, 20);
+    return { path, sections };
+  }
   async function fetchReply(voice) {
     try {
       const res = await fetch(API, {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ voice, messages: history.map((m) => ({ role: m.role, content: m.content })) }),
+        body: JSON.stringify({ voice, page: whereAmI(), messages: history.map((m) => ({ role: m.role, content: m.content })) }),
       });
       const data = await res.json().catch(() => ({}));
       return { ok: res.ok, reply: data.reply || `Oops, something broke on my side. Email me at ${EMAIL}?`, actions: Array.isArray(data.actions) ? data.actions : [] };
