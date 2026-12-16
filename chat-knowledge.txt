@@ -1263,12 +1263,12 @@ Done
 Matching rules
 The logic for the first version, on paper
 Done
-UI design
-Inventory, suggestions and project screens
-In progress
 Similar apps
 A proper look at how they connect supplies to projects
 Planned
+UI design
+Inventory, suggestions and project screens
+In progress
 User interviews
 How crafters keep track of supplies today
 Planned
